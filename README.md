@@ -1,9 +1,10 @@
-````markdown
-# 🕋 Quran Tafsir JSON Dataset | قاعدة بيانات تفاسير القرآن الكريم
+# 🕋 Quran Tafsir JSON — 286 tafsirs in 34 languages | تفاسير القرآن الكريم بصيغة JSON
 
 [![JSON Data](https://img.shields.io/badge/Format-JSON-blue.svg)](#)
 [![Quran Ayahs](https://img.shields.io/badge/Ayahs-6236-success.svg)](#)
 [![Surahs](https://img.shields.io/badge/Surahs-114-success.svg)](#)
+[![Tafsirs](https://img.shields.io/badge/Tafsirs-286-orange.svg)](#)
+[![Languages](https://img.shields.io/badge/Languages-34-orange.svg)](#)
 [![Open Source](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red.svg)](#)
 
 بيانات القرآن الكريم كاملًا (114 سورة، 6236 آية) مع 8 تفاسير معتمدة، مهيأة ومنسقة بصيغة **JSON** لتكون جاهزة للاستخدام المباشر في تطبيقات الجوال، ومواقع الويب، وتطبيقات الخوادم (مثل Node.js) ومشاريع الذكاء الاصطناعي.
@@ -21,6 +22,29 @@ A comprehensive, structured JSON database for the Holy Quran and its interpretat
 - **دقة عالية:** تم مطابقة وتقسيم الآيات (6236 آية) بناءً على تقسيم مصحف المدينة المعتمد.
 - **التقسيم الموضوعي (جديد):** ملف واحد يقسم الآيات كلها إلى موضوعات، لكل موضوع مدى آياته ونصه
   وتصنيفه ولونان. التفاصيل في [`topical-division/`](./topical-division/README.md).
+
+## 🌍 كل التفاسير: 278 تفسيرا إضافيا بـ 34 لغة (All tafsirs)
+
+مجلد [`tafsir/`](./tafsir/) يضم 278 تفسيرا وترجمة تفسيرية بـ 34 لغة (110 تفسيرا عربيا، منها البحر المحيط، وفتح القدير، والدر المنثور، والكشاف، والتحرير والتنوير، واللباب، وتفسير ابن عثيمين، وغيرها)، إضافة إلى التفاسير الثمانية في `json-data/`.
+
+- المسار: `tafsir/<اللغة>/<معرف-التفسير>/<رقم-السورة>.json`، مثال: `tafsir/ar/al-bahr-al-muhit/002.json`.
+- الفهرس [`tafsir/index.json`](./tafsir/index.json) فيه لكل تفسير: المعرف، والاسم، واللغة، وعدد الآيات، والمسار.
+- بعض التفاسير تشرح مجموعة آيات في موضع واحد، فيظهر الشرح عند أول آية في المجموعة فقط.
+
+```json
+{"tafsir":"Al-Jalalayn","author":"Al-Jalalayn","language":"en","surah":1,
+ "ayahs":{"1":"In the Name of God ...","2":"..."}}
+```
+
+Languages: Arabic, English, Urdu, Indonesian, Turkish, Spanish, Bengali, Russian, Persian, Kurdish, French, German, Chinese, Japanese, Hindi, Malayalam, Tamil, Telugu, Thai, Vietnamese, Uzbek, Uyghur, Pashto, Bosnian, Albanian, Serbian, Azerbaijani, Kyrgyz, Khmer, Sinhala, Tagalog, Assamese, Fulah, Italian.
+
+Load one tafsir for one surah (no download of the whole repo needed):
+
+```js
+const url = "https://raw.githubusercontent.com/meibassam/Quran-Data-JSON/main/tafsir/ar/al-bahr-al-muhit/002.json";
+const { ayahs } = await (await fetch(url)).json();
+console.log(ayahs["255"]); // تفسير آية الكرسي
+```
 
 ## 🎨 التقسيم الموضوعي (Topical division)
 
@@ -68,7 +92,6 @@ console.log('الآية:', firstAyah.text);
 const ibnKathir = firstAyah.tafsir.find((t) => t.type === 'تفسير ابن كثير');
 console.log('التفسير:', ibnKathir.text);
 ```
-````
 
 ### 🧩 شكل البيانات (JSON Schema)
 
@@ -160,10 +183,4 @@ The dataset includes the following trusted interpretations:
 
 ## 🔍 Keywords / Tags
 
-`quran-api` `quran-json` `tafsir-api` `quran-database` `islamic-api` `quranic-dataset` `tafseer` `ibn-kathir` `al-jalalayn` `quran-data` `arabic-nlp` `quran-developer-tools` `mosahaf` `القرآن-الكريم` `تفاسير-القرآن` `قاعدة-بيانات-القرآن` `تطبيقات-إسلامية`
-
-```
-
-<ElicitationsGroup>
-
-```
+`quran-api` `quran-json` `quran-tafsir-json` `tafsir-json` `quran-translations` `multilingual-quran` `quran-dataset` `tafsir-dataset` `tafsir-api` `quran-database` `islamic-api` `quranic-dataset` `tafseer` `ibn-kathir` `al-jalalayn` `quran-data` `arabic-nlp` `quran-developer-tools` `mosahaf` `القرآن-الكريم` `تفاسير-القرآن` `قاعدة-بيانات-القرآن` `تطبيقات-إسلامية`
