@@ -30,16 +30,6 @@
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
-  "id": "al-basit",
-  "name": "Al-Basit",
-  "author": "Al-Basit",
-  "language": "ar",
-  "ayahs": 4942,
-  "surahs": 110,
-  "path": "tafsir/ar/al-basit/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
   "id": "al-dur-al-masun-lil-samin-al-halabi",
   "name": "Al Dur Al Masun Lil Samin Al Halabi",
   "author": "Al Dur Al Masun Lil Samin Al Halabi",
@@ -117,36 +107,6 @@
   "ayahs": 5069,
   "surahs": 114,
   "path": "tafsir/ar/al-muyassar-fi-al-gharib/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
-  "id": "al-nashr-li-ibn-al-jazari",
-  "name": "Al Nashr li Ibn Al Jazari",
-  "author": "Al Nashr li Ibn Al Jazari",
-  "language": "ar",
-  "ayahs": 1426,
-  "surahs": 108,
-  "path": "tafsir/ar/al-nashr-li-ibn-al-jazari/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
-  "id": "al-qira-at-al-mawsoo-ah-al-qur-aniyyah",
-  "name": "Al Qira'at Al Mawsoo'ah Al Qur'aniyyah",
-  "author": "Al Qira'at Al Mawsoo'ah Al Qur'aniyyah",
-  "language": "ar",
-  "ayahs": 2343,
-  "surahs": 113,
-  "path": "tafsir/ar/al-qira-at-al-mawsoo-ah-al-qur-aniyyah/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
-  "id": "al-wajiz-wahidi",
-  "name": "Al-Wajiz Wahidi",
-  "author": "Al-Wajiz Wahidi",
-  "language": "ar",
-  "ayahs": 1510,
-  "surahs": 12,
-  "path": "tafsir/ar/al-wajiz-wahidi/",
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
@@ -320,16 +280,6 @@
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
-  "id": "ayah-dependency-graphs",
-  "name": "Ayah Dependency Graphs",
-  "author": "Ayah Dependency Graphs",
-  "language": "ar",
-  "ayahs": 2435,
-  "surahs": 65,
-  "path": "tafsir/ar/ayah-dependency-graphs/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
   "id": "baghawi",
   "name": "تفسير البغوي",
   "author": "تفسير البغوي",
@@ -500,16 +450,6 @@
   "source": "QuranHub (Misraj AI)"
  },
  {
-  "id": "quranhub-ar.basit",
-  "name": "البسيط",
-  "author": null,
-  "language": "ar",
-  "ayahs": 4848,
-  "surahs": 110,
-  "path": "tafsir/ar/quranhub-ar.basit/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
   "id": "quranhub-ar.biqai",
   "name": "نظم الدرر للبقاعي",
   "author": null,
@@ -537,16 +477,6 @@
   "ayahs": 4596,
   "surahs": 114,
   "path": "tafsir/ar/quranhub-ar.durmasun/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-ar.ibnabihatim",
-  "name": "تفسير ابن أبي حاتم",
-  "author": null,
-  "language": "ar",
-  "ayahs": 2211,
-  "surahs": 20,
-  "path": "tafsir/ar/quranhub-ar.ibnabihatim/",
   "source": "QuranHub (Misraj AI)"
  },
  {
@@ -760,26 +690,6 @@
   "source": "QuranHub (Misraj AI)"
  },
  {
-  "id": "quranhub-ar.nashrijazari",
-  "name": "النشر لابن الجزري",
-  "author": null,
-  "language": "ar",
-  "ayahs": 1426,
-  "surahs": 108,
-  "path": "tafsir/ar/quranhub-ar.nashrijazari/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-ar.osaimi",
-  "name": "تفسير الفاتحة للشيخ صالح العصيمي",
-  "author": null,
-  "language": "ar",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/ar/quranhub-ar.osaimi/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
   "id": "quranhub-ar.qanuji",
   "name": "فتح البيان للقنوجي",
   "author": null,
@@ -797,26 +707,6 @@
   "ayahs": 3989,
   "surahs": 114,
   "path": "tafsir/ar/quranhub-ar.qasimi/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-ar.qatayba",
-  "name": "غريب القرآن لابن قتيبة",
-  "author": null,
-  "language": "ar",
-  "ayahs": 2290,
-  "surahs": 112,
-  "path": "tafsir/ar/quranhub-ar.qatayba/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-ar.qiraat",
-  "name": "القراءات الموسوعة القرآنية",
-  "author": null,
-  "language": "ar",
-  "ayahs": 2329,
-  "surahs": 113,
-  "path": "tafsir/ar/quranhub-ar.qiraat/",
   "source": "QuranHub (Misraj AI)"
  },
  {
@@ -857,16 +747,6 @@
   "ayahs": 1756,
   "surahs": 114,
   "path": "tafsir/ar/quranhub-ar.saddi/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-ar.samani",
-  "name": "تفسير السمعاني",
-  "author": null,
-  "language": "ar",
-  "ayahs": 5822,
-  "surahs": 113,
-  "path": "tafsir/ar/quranhub-ar.samani/",
   "source": "QuranHub (Misraj AI)"
  },
  {
@@ -1030,16 +910,6 @@
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
-  "id": "tafsir-al-baydawi",
-  "name": "Tafsir Al-Baydawi",
-  "author": "Tafsir Al-Baydawi",
-  "language": "ar",
-  "ayahs": 3811,
-  "surahs": 37,
-  "path": "tafsir/ar/tafsir-al-baydawi/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
   "id": "tafsir-al-mawardi",
   "name": "Tafsir Al-Mawardi",
   "author": "Tafsir Al-Mawardi",
@@ -1070,16 +940,6 @@
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
-  "id": "tafsir-al-sam-ani",
-  "name": "Tafsir Al-Sam'ani",
-  "author": "Tafsir Al-Sam'ani",
-  "language": "ar",
-  "ayahs": 6100,
-  "surahs": 113,
-  "path": "tafsir/ar/tafsir-al-sam-ani/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
   "id": "tafsir-al-samarqandi",
   "name": "Tafsir Al-Samarqandi",
   "author": "Tafsir Al-Samarqandi",
@@ -1087,16 +947,6 @@
   "ayahs": 6236,
   "surahs": 114,
   "path": "tafsir/ar/tafsir-al-samarqandi/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
-  "id": "tafsir-ibn-abi-hatim",
-  "name": "Tafsir Ibn Abi Hatim",
-  "author": "Tafsir Ibn Abi Hatim",
-  "language": "ar",
-  "ayahs": 2211,
-  "surahs": 20,
-  "path": "tafsir/ar/tafsir-ibn-abi-hatim/",
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
@@ -1137,16 +987,6 @@
   "ayahs": 5439,
   "surahs": 114,
   "path": "tafsir/ar/tafsir-ibn-juzay/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
-  "id": "tafsir-ibn-uthaymeen",
-  "name": "Tafsir Ibn Uthaymeen",
-  "author": "Tafsir Ibn Uthaymeen",
-  "language": "ar",
-  "ayahs": 3456,
-  "surahs": 72,
-  "path": "tafsir/ar/tafsir-ibn-uthaymeen/",
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
@@ -1230,16 +1070,6 @@
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
-  "id": "bn-tafisr-fathul-majid",
-  "name": "Tafsir Fathul Majid",
-  "author": "AbdulRahman Bin Hasan Al-Alshaikh",
-  "language": "bn",
-  "ayahs": 204,
-  "surahs": 36,
-  "path": "tafsir/bn/bn-tafisr-fathul-majid/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
   "id": "bn-tafseer-ibn-e-kaseer",
   "name": "Tafseer ibn Kathir",
   "author": "Tawheed Publication",
@@ -1290,16 +1120,6 @@
   "source": "QuranHub (Misraj AI)"
  },
  {
-  "id": "quranhub-bn.fathulmajid",
-  "name": "فتح المجيد",
-  "author": null,
-  "language": "bn",
-  "ayahs": 205,
-  "surahs": 36,
-  "path": "tafsir/bn/quranhub-bn.fathulmajid/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
   "id": "quranhub-bn.ibnkathir",
   "name": "تفسير ابن كثير",
   "author": null,
@@ -1318,16 +1138,6 @@
   "surahs": 114,
   "path": "tafsir/bn/quranhub-bn.mukhtasar/",
   "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "tafisr-fathul-majid-bn",
-  "name": "Tafsir Fathul Majid",
-  "author": "Tafsir Fathul Majid",
-  "language": "bn",
-  "ayahs": 206,
-  "surahs": 36,
-  "path": "tafsir/bn/tafisr-fathul-majid-bn/",
-  "source": "spa5k/tafsir_api (quran.com)"
  },
  {
   "id": "bosnian-mokhtasar",
@@ -1354,8 +1164,8 @@
   "name": null,
   "author": "Muhammad Ibn Ahmad Ibn Rassoul",
   "language": "de",
-  "ayahs": 0,
-  "surahs": 0,
+  "ayahs": 2916,
+  "surahs": 114,
   "path": "tafsir/de/de-tafsir-al-quran-al-karim/",
   "source": "Tafsir-main (local)"
  },
@@ -1367,26 +1177,6 @@
   "ayahs": 6236,
   "surahs": 114,
   "path": "tafsir/en/en-al-jalalayn/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
-  "id": "en-al-qushairi-tafsir",
-  "name": "Al Qushairi Tafsir",
-  "author": "Al Qushairi Tafsir",
-  "language": "en",
-  "ayahs": 1290,
-  "surahs": 94,
-  "path": "tafsir/en/en-al-qushairi-tafsir/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
-  "id": "en-kashani-tafsir",
-  "name": "Kashani Tafsir",
-  "author": "Kashani Tafsir",
-  "language": "en",
-  "ayahs": 1668,
-  "surahs": 94,
-  "path": "tafsir/en/en-kashani-tafsir/",
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
@@ -1510,36 +1300,6 @@
   "source": "QuranHub (Misraj AI)"
  },
  {
-  "id": "quranhub-en.muyassarghareeb",
-  "name": "الميسر في الغريب",
-  "author": null,
-  "language": "en",
-  "ayahs": 6,
-  "surahs": 1,
-  "path": "tafsir/en/quranhub-en.muyassarghareeb/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-en.osaimi",
-  "name": "تفسير الفاتحة للشيخ صالح العصيمي",
-  "author": null,
-  "language": "en",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/en/quranhub-en.osaimi/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-en.qatayba",
-  "name": "غريب القرآن لابن قتيبة",
-  "author": null,
-  "language": "en",
-  "ayahs": 5,
-  "surahs": 1,
-  "path": "tafsir/en/quranhub-en.qatayba/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
   "id": "quranhub-en.qurtubi",
   "name": "تفسير القرطبي",
   "author": null,
@@ -1577,16 +1337,6 @@
   "ayahs": 6236,
   "surahs": 114,
   "path": "tafsir/en/quranhub-en.tanwiralmiqbas/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-en.tazkirulquran",
-  "name": "تذكرة القرآن",
-  "author": null,
-  "language": "en",
-  "ayahs": 1952,
-  "surahs": 113,
-  "path": "tafsir/en/quranhub-en.tazkirulquran/",
   "source": "QuranHub (Misraj AI)"
  },
  {
@@ -1650,16 +1400,6 @@
   "source": "QuranHub (Misraj AI)"
  },
  {
-  "id": "quranhub-es.mukhtasar",
-  "name": "المختصر في التفسير",
-  "author": null,
-  "language": "es",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/es/quranhub-es.mukhtasar/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
   "id": "quranhub-es.muyassar",
   "name": "التفسير الميسر المجمع",
   "author": null,
@@ -1667,36 +1407,6 @@
   "ayahs": 6236,
   "surahs": 114,
   "path": "tafsir/es/quranhub-es.muyassar/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-es.muyassarghareeb",
-  "name": "الميسر في الغريب",
-  "author": null,
-  "language": "es",
-  "ayahs": 6,
-  "surahs": 1,
-  "path": "tafsir/es/quranhub-es.muyassarghareeb/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-es.osaimi",
-  "name": "تفسير الفاتحة للشيخ صالح العصيمي",
-  "author": null,
-  "language": "es",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/es/quranhub-es.osaimi/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-es.qatayba",
-  "name": "غريب القرآن لابن قتيبة",
-  "author": null,
-  "language": "es",
-  "ayahs": 5,
-  "surahs": 1,
-  "path": "tafsir/es/quranhub-es.qatayba/",
   "source": "QuranHub (Misraj AI)"
  },
  {
@@ -1870,16 +1580,6 @@
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
-  "id": "in-tafsir-jalalayn",
-  "name": "Tafsir Jalalayn",
-  "author": "Tafsir Jalalayn",
-  "language": "id",
-  "ayahs": 0,
-  "surahs": 0,
-  "path": "tafsir/id/in-tafsir-jalalayn/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
   "id": "indonesian-mokhtasar",
   "name": "Indoniesua Al-Mukhtasar in Interpreting the Noble Quran",
   "author": "Indoniesua Al-Mukhtasar in Interpreting the Noble Quran",
@@ -1920,16 +1620,6 @@
   "source": "QuranHub (Misraj AI)"
  },
  {
-  "id": "quranhub-id.mukhtasar",
-  "name": "المختصر في التفسير",
-  "author": null,
-  "language": "id",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/id/quranhub-id.mukhtasar/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
   "id": "quranhub-id.muyassar",
   "name": "التفسير الميسر المجمع",
   "author": null,
@@ -1937,36 +1627,6 @@
   "ayahs": 6236,
   "surahs": 114,
   "path": "tafsir/id/quranhub-id.muyassar/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-id.muyassarghareeb",
-  "name": "الميسر في الغريب",
-  "author": null,
-  "language": "id",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/id/quranhub-id.muyassarghareeb/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-id.osaimi",
-  "name": "تفسير الفاتحة للشيخ صالح العصيمي",
-  "author": null,
-  "language": "id",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/id/quranhub-id.osaimi/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-id.qatayba",
-  "name": "غريب القرآن لابن قتيبة",
-  "author": null,
-  "language": "id",
-  "ayahs": 5,
-  "surahs": 1,
-  "path": "tafsir/id/quranhub-id.qatayba/",
   "source": "QuranHub (Misraj AI)"
  },
  {
@@ -2420,16 +2080,6 @@
   "source": "QuranHub (Misraj AI)"
  },
  {
-  "id": "quranhub-tr.mukhtasar",
-  "name": "المختصر في التفسير",
-  "author": null,
-  "language": "tr",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/tr/quranhub-tr.mukhtasar/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
   "id": "quranhub-tr.muyassar",
   "name": "التفسير الميسر المجمع",
   "author": null,
@@ -2437,36 +2087,6 @@
   "ayahs": 6236,
   "surahs": 114,
   "path": "tafsir/tr/quranhub-tr.muyassar/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-tr.muyassarghareeb",
-  "name": "الميسر في الغريب",
-  "author": null,
-  "language": "tr",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/tr/quranhub-tr.muyassarghareeb/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-tr.osaimi",
-  "name": "تفسير الفاتحة للشيخ صالح العصيمي",
-  "author": null,
-  "language": "tr",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/tr/quranhub-tr.osaimi/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-tr.qatayba",
-  "name": "غريب القرآن لابن قتيبة",
-  "author": null,
-  "language": "tr",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/tr/quranhub-tr.qatayba/",
   "source": "QuranHub (Misraj AI)"
  },
  {
@@ -2610,16 +2230,6 @@
   "source": "QuranHub (Misraj AI)"
  },
  {
-  "id": "quranhub-ur.mukhtasar",
-  "name": "المختصر في التفسير",
-  "author": null,
-  "language": "ur",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/ur/quranhub-ur.mukhtasar/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
   "id": "quranhub-ur.muyassar",
   "name": "التفسير الميسر المجمع",
   "author": null,
@@ -2627,36 +2237,6 @@
   "ayahs": 6236,
   "surahs": 114,
   "path": "tafsir/ur/quranhub-ur.muyassar/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-ur.muyassarghareeb",
-  "name": "الميسر في الغريب",
-  "author": null,
-  "language": "ur",
-  "ayahs": 6,
-  "surahs": 1,
-  "path": "tafsir/ur/quranhub-ur.muyassarghareeb/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-ur.osaimi",
-  "name": "تفسير الفاتحة للشيخ صالح العصيمي",
-  "author": null,
-  "language": "ur",
-  "ayahs": 7,
-  "surahs": 1,
-  "path": "tafsir/ur/quranhub-ur.osaimi/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-ur.qatayba",
-  "name": "غريب القرآن لابن قتيبة",
-  "author": null,
-  "language": "ur",
-  "ayahs": 5,
-  "surahs": 1,
-  "path": "tafsir/ur/quranhub-ur.qatayba/",
   "source": "QuranHub (Misraj AI)"
  },
  {
@@ -2700,16 +2280,6 @@
   "source": "QuranHub (Misraj AI)"
  },
  {
-  "id": "quranhub-ur.tazkirulquran",
-  "name": "تذكرة القرآن",
-  "author": null,
-  "language": "ur",
-  "ayahs": 1558,
-  "surahs": 100,
-  "path": "tafsir/ur/quranhub-ur.tazkirulquran/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
   "id": "quranhub-ur.wasit",
   "name": "التفسير الوسيط",
   "author": null,
@@ -2717,16 +2287,6 @@
   "ayahs": 6236,
   "surahs": 114,
   "path": "tafsir/ur/quranhub-ur.wasit/",
-  "source": "QuranHub (Misraj AI)"
- },
- {
-  "id": "quranhub-ur.zilal",
-  "name": "في ظلال القرآن",
-  "author": null,
-  "language": "ur",
-  "ayahs": 3995,
-  "surahs": 113,
-  "path": "tafsir/ur/quranhub-ur.zilal/",
   "source": "QuranHub (Misraj AI)"
  },
  {
