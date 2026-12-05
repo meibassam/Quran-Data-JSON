@@ -1,6 +1,6 @@
 # 📖 Quran JSON: 242 Tafsirs + 87 Translations in 62 Languages | القرآن الكريم JSON: تفاسير وترجمات معاني
 
-[![Tafsirs](https://img.shields.io/badge/Tafsirs-242-orange.svg)](./tafsir/) [![Translations](https://img.shields.io/badge/Translations-87-blue.svg)](./translation/) [![Languages](https://img.shields.io/badge/Languages-62-success.svg)](#-languages--اللغات) [![Ayahs](https://img.shields.io/badge/Ayahs-6236-success.svg)](#) [![Format](https://img.shields.io/badge/Format-JSON-lightgrey.svg)](#)
+[![Tafsirs](https://img.shields.io/badge/Tafsirs-242-orange.svg)](./tafsir/) [![Translations](https://img.shields.io/badge/Translations-87-blue.svg)](./translation/) [![Languages](https://img.shields.io/badge/Languages-62-success.svg)](#-languages--اللغات) ![Ayahs](https://img.shields.io/badge/Ayahs-6236-success.svg) ![Format](https://img.shields.io/badge/Format-JSON-lightgrey.svg)
 
 أكبر مجموعة مفتوحة لبيانات القرآن الكريم بصيغة **JSON**: **242 تفسيرا** و**87 ترجمة لمعاني القرآن** بـ **62 لغة**، لكل الآيات الـ 6236 في السور الـ 114، مع تقسيم موضوعي لآيات القرآن. جاهزة لتطبيقات الجوال، ومواقع الويب، والخوادم (Node.js وPython وغيرها)، ومشاريع الذكاء الاصطناعي ومعالجة اللغة.
 
@@ -63,70 +63,70 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 
 ## 🌍 Languages | اللغات
 
-| Language | Native | العربية | Tafsirs | Translations |
+| Language | Native | In its language · بلغتها | Tafsirs | Translations |
 |---|---|---|---|---|
 | Arabic Quran (`ar`) | العربية | القرآن بالعربية | [102](./tafsir/ar/) | – |
-| English Quran (`en`) | English | القرآن بالإنجليزية | [20](./tafsir/en/) | [3](./translation/en/) |
-| Afar Quran (`aa`) | Qafaraf | القرآن بالعفرية | – | [1](./translation/aa/) |
-| Akan (Asante) Quran (`ak`) | Akan | القرآن بالأكانية | – | [1](./translation/ak/) |
-| Albanian Quran (`sq`) | Shqip | القرآن بالألبانية | [2](./tafsir/sq/) | [2](./translation/sq/) |
-| Amharic Quran (`am`) | አማርኛ | القرآن بالأمهرية | – | [2](./translation/am/) |
-| Assamese Quran (`as`) | অসমীয়া | القرآن بالأسامية | [2](./tafsir/as/) | [1](./translation/as/) |
-| Azerbaijani Quran (`az`) | Azərbaycanca | القرآن بالأذرية | [2](./tafsir/az/) | [1](./translation/az/) |
-| Bengali (Bangla) Quran (`bn`) | বাংলা | القرآن بالبنغالية | [8](./tafsir/bn/) | [1](./translation/bn/) |
-| Bosnian Quran (`bs`) | Bosanski | القرآن بالبوسنية | [2](./tafsir/bs/) | [2](./translation/bs/) |
-| Cebuano Quran (`ceb`) | Cebuano | القرآن بالسيبوانية | – | [1](./translation/ceb/) |
-| Chinese Quran (`zh`) | 中文 | القرآن بالصينية | [1](./tafsir/zh/) | [2](./translation/zh/) |
-| Croatian Quran (`hr`) | Hrvatski | القرآن بالكرواتية | – | [1](./translation/hr/) |
-| Dutch Quran (`nl`) | Nederlands | القرآن بالهولندية | – | [1](./translation/nl/) |
-| French Quran (`fr`) | Français | القرآن بالفرنسية | [2](./tafsir/fr/) | [2](./translation/fr/) |
-| Fula (Fulani) Quran (`ff`) | Fulfulde | القرآن بالفولانية | [2](./tafsir/ff/) | [1](./translation/ff/) |
-| Georgian Quran (`ka`) | ქართული | القرآن بالجورجية | – | [1](./translation/ka/) |
-| German Quran (`de`) | Deutsch | القرآن بالألمانية | [1](./tafsir/de/) | [2](./translation/de/) |
-| Gujarati Quran (`gu`) | ગુજરાતી | القرآن بالغوجاراتية | – | [1](./translation/gu/) |
-| Hausa Quran (`ha`) | Hausa | القرآن بالهوسا | – | [1](./translation/ha/) |
-| Hindi Quran (`hi`) | हिन्दी | القرآن بالهندية | [2](./tafsir/hi/) | [1](./translation/hi/) |
-| Indonesian Quran (`id`) | Bahasa Indonesia | القرآن بالإندونيسية | [11](./tafsir/id/) | [3](./translation/id/) |
-| Italian Quran (`it`) | Italiano | القرآن بالإيطالية | [2](./tafsir/it/) | [1](./translation/it/) |
-| Japanese Quran (`ja`) | 日本語 | القرآن باليابانية | [2](./tafsir/ja/) | [1](./translation/ja/) |
-| Kannada Quran (`kn`) | ಕನ್ನಡ | القرآن بالكنادية | – | [1](./translation/kn/) |
-| Khmer (Cambodian) Quran (`km`) | ខ្មែរ | القرآن بالخميرية | [2](./tafsir/km/) | [2](./translation/km/) |
-| Kinyarwanda Quran (`rw`) | Ikinyarwanda | القرآن بالكينيارواندية | – | [1](./translation/rw/) |
-| Kirundi Quran (`rn`) | Ikirundi | القرآن بالكيروندية | – | [1](./translation/rn/) |
-| Kurdish Quran (`ku`) | Kurdî / کوردی | القرآن بالكردية | [4](./tafsir/ku/) | [1](./translation/ku/) |
-| Kyrgyz Quran (`ky`) | Кыргызча | القرآن بالقيرغيزية | [2](./tafsir/ky/) | [1](./translation/ky/) |
-| Lingala Quran (`ln`) | Lingála | القرآن باللينغالا | – | [1](./translation/ln/) |
-| Lithuanian Quran (`lt`) | Lietuvių | القرآن بالليتوانية | – | [1](./translation/lt/) |
-| Macedonian Quran (`mk`) | Македонски | القرآن بالمقدونية | – | [1](./translation/mk/) |
-| Maguindanao Quran (`mdh`) | Maguindanaon | القرآن بالماجنداناوية | – | [1](./translation/mdh/) |
-| Malay Quran (`ms`) | Bahasa Melayu | القرآن بالملايوية | – | [1](./translation/ms/) |
-| Malayalam Quran (`ml`) | മലയാളം | القرآن بالمليبارية | [2](./tafsir/ml/) | [1](./translation/ml/) |
-| Mossi (Mooré) Quran (`mos`) | Mooré | القرآن بالموسية | – | [1](./translation/mos/) |
-| N'Ko Quran (`nqo`) | ߒߞߏ | القرآن بالنكو | – | [1](./translation/nqo/) |
-| Oromo Quran (`om`) | Afaan Oromoo | القرآن بالأورومية | – | [2](./translation/om/) |
-| Pashto Quran (`ps`) | پښتو | القرآن بالبشتو | [2](./tafsir/ps/) | [1](./translation/ps/) |
-| Persian (Farsi) Quran (`fa`) | فارسی | القرآن بالفارسية | [4](./tafsir/fa/) | [1](./translation/fa/) |
-| Portuguese Quran (`pt`) | Português | القرآن بالبرتغالية | – | [1](./translation/pt/) |
-| Punjabi Quran (`pa`) | ਪੰਜਾਬੀ | القرآن بالبنجابية | – | [1](./translation/pa/) |
-| Romanian Quran (`ro`) | Română | القرآن بالرومانية | – | [1](./translation/ro/) |
-| Russian Quran (`ru`) | Русский | القرآن بالروسية | [7](./tafsir/ru/) | [7](./translation/ru/) |
-| Serbian Quran (`sr`) | Srpski | القرآن بالصربية | [2](./tafsir/sr/) | [1](./translation/sr/) |
-| Sinhala Quran (`si`) | සිංහල | القرآن بالسنهالية | [2](./tafsir/si/) | [1](./translation/si/) |
-| Somali Quran (`so`) | Soomaali | القرآن بالصومالية | – | [1](./translation/so/) |
-| Spanish Quran (`es`) | Español | القرآن بالإسبانية | [10](./tafsir/es/) | [3](./translation/es/) |
-| Swahili Quran (`sw`) | Kiswahili | القرآن بالسواحيلية | – | [2](./translation/sw/) |
-| Swedish Quran (`sv`) | Svenska | القرآن بالسويدية | – | [1](./translation/sv/) |
-| Tagalog (Filipino) Quran (`tl`) | Tagalog | القرآن بالتاغالوغية | [2](./tafsir/tl/) | [1](./translation/tl/) |
-| Tajik Quran (`tg`) | Тоҷикӣ | القرآن بالطاجيكية | – | [1](./translation/tg/) |
-| Tamil Quran (`ta`) | தமிழ் | القرآن بالتاميلية | [2](./tafsir/ta/) | [3](./translation/ta/) |
-| Telugu Quran (`te`) | తెలుగు | القرآن بالتيلوغوية | [2](./tafsir/te/) | [1](./translation/te/) |
-| Thai Quran (`th`) | ไทย | القرآن بالتايلاندية | [2](./tafsir/th/) | [1](./translation/th/) |
-| Turkish Quran (`tr`) | Türkçe | القرآن بالتركية | [12](./tafsir/tr/) | [3](./translation/tr/) |
-| Urdu Quran (`ur`) | اردو | القرآن بالأردية | [18](./tafsir/ur/) | [1](./translation/ur/) |
-| Uyghur Quran (`ug`) | ئۇيغۇرچە | القرآن بالأويغورية | [2](./tafsir/ug/) | [1](./translation/ug/) |
-| Uzbek Quran (`uz`) | O'zbekcha | القرآن بالأوزبكية | [2](./tafsir/uz/) | [2](./translation/uz/) |
-| Vietnamese Quran (`vi`) | Tiếng Việt | القرآن بالفيتنامية | [2](./tafsir/vi/) | [1](./translation/vi/) |
-| Yoruba Quran (`yo`) | Yorùbá | القرآن باليوروبا | – | [1](./translation/yo/) |
+| English Quran (`en`) | English | Quran in English | [20](./tafsir/en/) | [3](./translation/en/) |
+| Afar Quran (`aa`) | Qafaraf | Qur'aan · Qafaraf | – | [1](./translation/aa/) |
+| Akan (Asante) Quran (`ak`) | Akan | Kur'an · Akan | – | [1](./translation/ak/) |
+| Albanian Quran (`sq`) | Shqip | Kurani në shqip | [2](./tafsir/sq/) | [2](./translation/sq/) |
+| Amharic Quran (`am`) | አማርኛ | ቁርኣን በአማርኛ | – | [2](./translation/am/) |
+| Assamese Quran (`as`) | অসমীয়া | অসমীয়াত কোৰআন | [2](./tafsir/as/) | [1](./translation/as/) |
+| Azerbaijani Quran (`az`) | Azərbaycanca | Quran Azərbaycan dilində | [2](./tafsir/az/) | [1](./translation/az/) |
+| Bengali (Bangla) Quran (`bn`) | বাংলা | বাংলায় কুরআন | [8](./tafsir/bn/) | [1](./translation/bn/) |
+| Bosnian Quran (`bs`) | Bosanski | Kur'an na bosanskom | [2](./tafsir/bs/) | [2](./translation/bs/) |
+| Cebuano Quran (`ceb`) | Cebuano | Quran sa Binisaya | – | [1](./translation/ceb/) |
+| Chinese Quran (`zh`) | 中文 | 古兰经 中文 | [1](./tafsir/zh/) | [2](./translation/zh/) |
+| Croatian Quran (`hr`) | Hrvatski | Kur'an na hrvatskom | – | [1](./translation/hr/) |
+| Dutch Quran (`nl`) | Nederlands | Koran in het Nederlands | – | [1](./translation/nl/) |
+| French Quran (`fr`) | Français | Coran en français | [2](./tafsir/fr/) | [2](./translation/fr/) |
+| Fula (Fulani) Quran (`ff`) | Fulfulde | Alkur'aana · Fulfulde | [2](./tafsir/ff/) | [1](./translation/ff/) |
+| Georgian Quran (`ka`) | ქართული | ყურანი ქართულად | – | [1](./translation/ka/) |
+| German Quran (`de`) | Deutsch | Koran auf Deutsch | [1](./tafsir/de/) | [2](./translation/de/) |
+| Gujarati Quran (`gu`) | ગુજરાતી | ગુજરાતીમાં કુરાન | – | [1](./translation/gu/) |
+| Hausa Quran (`ha`) | Hausa | Alƙur'ani da Hausa | – | [1](./translation/ha/) |
+| Hindi Quran (`hi`) | हिन्दी | हिंदी में क़ुरआन | [2](./tafsir/hi/) | [1](./translation/hi/) |
+| Indonesian Quran (`id`) | Bahasa Indonesia | Al-Qur'an dalam Bahasa Indonesia | [11](./tafsir/id/) | [3](./translation/id/) |
+| Italian Quran (`it`) | Italiano | Corano in italiano | [2](./tafsir/it/) | [1](./translation/it/) |
+| Japanese Quran (`ja`) | 日本語 | クルアーン 日本語訳 | [2](./tafsir/ja/) | [1](./translation/ja/) |
+| Kannada Quran (`kn`) | ಕನ್ನಡ | ಕನ್ನಡದಲ್ಲಿ ಕುರಾನ್ | – | [1](./translation/kn/) |
+| Khmer (Cambodian) Quran (`km`) | ខ្មែរ | គម្ពីរគូរ៉ាន ភាសាខ្មែរ | [2](./tafsir/km/) | [2](./translation/km/) |
+| Kinyarwanda Quran (`rw`) | Ikinyarwanda | Korowani mu Kinyarwanda | – | [1](./translation/rw/) |
+| Kirundi Quran (`rn`) | Ikirundi | Qur'ani · Ikirundi | – | [1](./translation/rn/) |
+| Kurdish Quran (`ku`) | Kurdî / کوردی | Quran bi Kurdî · قورئان بە کوردی | [4](./tafsir/ku/) | [1](./translation/ku/) |
+| Kyrgyz Quran (`ky`) | Кыргызча | Куран кыргызча | [2](./tafsir/ky/) | [1](./translation/ky/) |
+| Lingala Quran (`ln`) | Lingála | Kurani na Lingala | – | [1](./translation/ln/) |
+| Lithuanian Quran (`lt`) | Lietuvių | Koranas lietuviškai | – | [1](./translation/lt/) |
+| Macedonian Quran (`mk`) | Македонски | Куран на македонски | – | [1](./translation/mk/) |
+| Maguindanao Quran (`mdh`) | Maguindanaon | Qur'an · Maguindanaon | – | [1](./translation/mdh/) |
+| Malay Quran (`ms`) | Bahasa Melayu | Al-Quran dalam Bahasa Melayu | – | [1](./translation/ms/) |
+| Malayalam Quran (`ml`) | മലയാളം | മലയാളത്തിൽ ഖുർആൻ | [2](./tafsir/ml/) | [1](./translation/ml/) |
+| Mossi (Mooré) Quran (`mos`) | Mooré | Kur'aana · Mooré | – | [1](./translation/mos/) |
+| N'Ko Quran (`nqo`) | ߒߞߏ | Quran · ߒߞߏ | – | [1](./translation/nqo/) |
+| Oromo Quran (`om`) | Afaan Oromoo | Qur'aana Afaan Oromootiin | – | [2](./translation/om/) |
+| Pashto Quran (`ps`) | پښتو | قرآن په پښتو | [2](./tafsir/ps/) | [1](./translation/ps/) |
+| Persian (Farsi) Quran (`fa`) | فارسی | قرآن به فارسی | [4](./tafsir/fa/) | [1](./translation/fa/) |
+| Portuguese Quran (`pt`) | Português | Alcorão em português | – | [1](./translation/pt/) |
+| Punjabi Quran (`pa`) | ਪੰਜਾਬੀ | ਪੰਜਾਬੀ ਵਿੱਚ ਕੁਰਆਨ | – | [1](./translation/pa/) |
+| Romanian Quran (`ro`) | Română | Coranul în limba română | – | [1](./translation/ro/) |
+| Russian Quran (`ru`) | Русский | Коран на русском | [7](./tafsir/ru/) | [7](./translation/ru/) |
+| Serbian Quran (`sr`) | Srpski | Kur'an na srpskom | [2](./tafsir/sr/) | [1](./translation/sr/) |
+| Sinhala Quran (`si`) | සිංහල | සිංහලෙන් කුර්ආනය | [2](./tafsir/si/) | [1](./translation/si/) |
+| Somali Quran (`so`) | Soomaali | Quraanka af Soomaali | – | [1](./translation/so/) |
+| Spanish Quran (`es`) | Español | Corán en español | [10](./tafsir/es/) | [3](./translation/es/) |
+| Swahili Quran (`sw`) | Kiswahili | Qur'ani kwa Kiswahili | – | [2](./translation/sw/) |
+| Swedish Quran (`sv`) | Svenska | Koranen på svenska | – | [1](./translation/sv/) |
+| Tagalog (Filipino) Quran (`tl`) | Tagalog | Quran sa Tagalog | [2](./tafsir/tl/) | [1](./translation/tl/) |
+| Tajik Quran (`tg`) | Тоҷикӣ | Қуръон бо забони тоҷикӣ | – | [1](./translation/tg/) |
+| Tamil Quran (`ta`) | தமிழ் | தமிழில் குர்ஆன் | [2](./tafsir/ta/) | [3](./translation/ta/) |
+| Telugu Quran (`te`) | తెలుగు | తెలుగులో ఖురాన్ | [2](./tafsir/te/) | [1](./translation/te/) |
+| Thai Quran (`th`) | ไทย | อัลกุรอานภาษาไทย | [2](./tafsir/th/) | [1](./translation/th/) |
+| Turkish Quran (`tr`) | Türkçe | Kur'an-ı Kerim Türkçe meali | [12](./tafsir/tr/) | [3](./translation/tr/) |
+| Urdu Quran (`ur`) | اردو | قرآن اردو ترجمہ | [18](./tafsir/ur/) | [1](./translation/ur/) |
+| Uyghur Quran (`ug`) | ئۇيغۇرچە | ئۇيغۇرچە قۇرئان | [2](./tafsir/ug/) | [1](./translation/ug/) |
+| Uzbek Quran (`uz`) | O'zbekcha | Qur'on o'zbek tilida | [2](./tafsir/uz/) | [2](./translation/uz/) |
+| Vietnamese Quran (`vi`) | Tiếng Việt | Kinh Qur'an tiếng Việt | [2](./tafsir/vi/) | [1](./translation/vi/) |
+| Yoruba Quran (`yo`) | Yorùbá | Al-Kurani ni ede Yoruba | – | [1](./translation/yo/) |
 
 ## 📚 Full list | القائمة الكاملة
 
