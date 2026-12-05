@@ -1,10 +1,10 @@
-# 📖 Quran JSON: 286 Tafsirs + 87 Translations in 62 Languages | القرآن الكريم JSON: تفاسير وترجمات معاني
+# 📖 Quran JSON: 242 Tafsirs + 87 Translations in 62 Languages | القرآن الكريم JSON: تفاسير وترجمات معاني
 
-[![Tafsirs](https://img.shields.io/badge/Tafsirs-286-orange.svg)](./tafsir/) [![Translations](https://img.shields.io/badge/Translations-87-blue.svg)](./translation/) [![Languages](https://img.shields.io/badge/Languages-62-success.svg)](#-languages--اللغات) [![Ayahs](https://img.shields.io/badge/Ayahs-6236-success.svg)](#) [![Format](https://img.shields.io/badge/Format-JSON-lightgrey.svg)](#)
+[![Tafsirs](https://img.shields.io/badge/Tafsirs-242-orange.svg)](./tafsir/) [![Translations](https://img.shields.io/badge/Translations-87-blue.svg)](./translation/) [![Languages](https://img.shields.io/badge/Languages-62-success.svg)](#-languages--اللغات) [![Ayahs](https://img.shields.io/badge/Ayahs-6236-success.svg)](#) [![Format](https://img.shields.io/badge/Format-JSON-lightgrey.svg)](#)
 
-أكبر مجموعة مفتوحة لبيانات القرآن الكريم بصيغة **JSON**: **286 تفسيرا** و**87 ترجمة لمعاني القرآن** بـ **62 لغة**، لكل الآيات الـ 6236 في السور الـ 114، مع تقسيم موضوعي لآيات القرآن. جاهزة لتطبيقات الجوال، ومواقع الويب، والخوادم (Node.js وPython وغيرها)، ومشاريع الذكاء الاصطناعي ومعالجة اللغة.
+أكبر مجموعة مفتوحة لبيانات القرآن الكريم بصيغة **JSON**: **242 تفسيرا** و**87 ترجمة لمعاني القرآن** بـ **62 لغة**، لكل الآيات الـ 6236 في السور الـ 114، مع تقسيم موضوعي لآيات القرآن. جاهزة لتطبيقات الجوال، ومواقع الويب، والخوادم (Node.js وPython وغيرها)، ومشاريع الذكاء الاصطناعي ومعالجة اللغة.
 
-The largest open **Quran JSON** dataset on GitHub: **286 tafsirs (Quran commentaries / tafseer)** and **87 Quran translations** in **62 languages**, covering all 6,236 ayahs (verses) of the 114 surahs (chapters), plus a topical division of the Quran. Free to use in Quran apps, websites, REST APIs, chatbots, RAG pipelines and NLP / AI datasets. No API key, no database: just JSON files you can fetch directly.
+The largest open **Quran JSON** dataset on GitHub: **242 tafsirs (Quran commentaries / tafseer)** and **87 Quran translations** in **62 languages**, covering all 6,236 ayahs (verses) of the 114 surahs (chapters), plus a topical division of the Quran. Free to use in Quran apps, websites, REST APIs, chatbots, RAG pipelines and NLP / AI datasets. No API key, no database: just JSON files you can fetch directly.
 
 ---
 
@@ -12,7 +12,7 @@ The largest open **Quran JSON** dataset on GitHub: **286 tafsirs (Quran commenta
 
 | Folder | المحتوى | Content |
 |---|---|---|
-| [`tafsir/`](./tafsir/) | 286 تفسيرا بـ 34 لغة، ملف لكل سورة | 286 tafsirs in 34 languages, one file per surah |
+| [`tafsir/`](./tafsir/) | 242 تفسيرا بـ 34 لغة، ملف لكل سورة | 242 tafsirs in 34 languages, one file per surah |
 | [`translation/`](./translation/) | 87 ترجمة لمعاني القرآن بـ 61 لغة، ملف لكل ترجمة | 87 Quran translations in 61 languages, one file per translation |
 | [`quran-with-8-tafsirs/`](./quran-with-8-tafsirs/) | بيانات القرآن الكريم كاملًا (114 سورة، 6236 آية) مع 8 تفاسير معتمدة، مهيأة ومنسقة بصيغة JSON لتكون جاهزة للاستخدام المباشر في تطبيقات الجوال، ومواقع الويب، وتطبيقات الخوادم (مثل Node.js) ومشاريع الذكاء الاصطناعي | Full Arabic Quran text with 8 classic Arabic tafsirs, one file per surah |
 | [`topical-division/`](./topical-division/) | التقسيم الموضوعي: 1231 موضوعا تغطي كل الآيات، بلونين عام وتفصيلي | Topical division: 1,231 topics covering every ayah, with colour categories |
@@ -41,7 +41,7 @@ surah = requests.get(f"{BASE}/quran-with-8-tafsirs/001_al-fatiha.json").json()
 
 ## 🧩 Data format | شكل البيانات
 
-**`tafsir/<lang>/<tafsir-id>/<NNN>.json`**: one surah of one tafsir (`NNN` = surah number, `001`..`114`). Ayah keys are ayah numbers. Some tafsirs explain a group of ayahs together; the text then sits under the first ayah of the group.
+**`tafsir/<lang>/<tafsir-id>/<NNN>.json`**: one surah of one tafsir (`NNN` = surah number, `001`..`114`). Every tafsir here covers all 114 surahs (كل تفسير هنا يغطي السور الـ114 كلها). Ayah keys are ayah numbers. Some tafsirs explain a group of ayahs together; the text then sits under the first ayah of the group.
 
 ```json
 {"tafsir":"تفسير ابن كثير","author":"تفسير ابن كثير","language":"ar","surah":1,"ayahs":{"1":"...","2":"..."}}
@@ -65,15 +65,15 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 
 | Language | Native | العربية | Tafsirs | Translations |
 |---|---|---|---|---|
-| Arabic Quran (`ar`) | العربية | القرآن بالعربية | [118](./tafsir/ar/) | – |
-| English Quran (`en`) | English | القرآن بالإنجليزية | [26](./tafsir/en/) | [3](./translation/en/) |
+| Arabic Quran (`ar`) | العربية | القرآن بالعربية | [102](./tafsir/ar/) | – |
+| English Quran (`en`) | English | القرآن بالإنجليزية | [20](./tafsir/en/) | [3](./translation/en/) |
 | Afar Quran (`aa`) | Qafaraf | القرآن بالعفرية | – | [1](./translation/aa/) |
 | Akan (Asante) Quran (`ak`) | Akan | القرآن بالأكانية | – | [1](./translation/ak/) |
 | Albanian Quran (`sq`) | Shqip | القرآن بالألبانية | [2](./tafsir/sq/) | [2](./translation/sq/) |
 | Amharic Quran (`am`) | አማርኛ | القرآن بالأمهرية | – | [2](./translation/am/) |
 | Assamese Quran (`as`) | অসমীয়া | القرآن بالأسامية | [2](./tafsir/as/) | [1](./translation/as/) |
 | Azerbaijani Quran (`az`) | Azərbaycanca | القرآن بالأذرية | [2](./tafsir/az/) | [1](./translation/az/) |
-| Bengali (Bangla) Quran (`bn`) | বাংলা | القرآن بالبنغالية | [11](./tafsir/bn/) | [1](./translation/bn/) |
+| Bengali (Bangla) Quran (`bn`) | বাংলা | القرآن بالبنغالية | [8](./tafsir/bn/) | [1](./translation/bn/) |
 | Bosnian Quran (`bs`) | Bosanski | القرآن بالبوسنية | [2](./tafsir/bs/) | [2](./translation/bs/) |
 | Cebuano Quran (`ceb`) | Cebuano | القرآن بالسيبوانية | – | [1](./translation/ceb/) |
 | Chinese Quran (`zh`) | 中文 | القرآن بالصينية | [1](./tafsir/zh/) | [2](./translation/zh/) |
@@ -86,7 +86,7 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 | Gujarati Quran (`gu`) | ગુજરાતી | القرآن بالغوجاراتية | – | [1](./translation/gu/) |
 | Hausa Quran (`ha`) | Hausa | القرآن بالهوسا | – | [1](./translation/ha/) |
 | Hindi Quran (`hi`) | हिन्दी | القرآن بالهندية | [2](./tafsir/hi/) | [1](./translation/hi/) |
-| Indonesian Quran (`id`) | Bahasa Indonesia | القرآن بالإندونيسية | [16](./tafsir/id/) | [3](./translation/id/) |
+| Indonesian Quran (`id`) | Bahasa Indonesia | القرآن بالإندونيسية | [11](./tafsir/id/) | [3](./translation/id/) |
 | Italian Quran (`it`) | Italiano | القرآن بالإيطالية | [2](./tafsir/it/) | [1](./translation/it/) |
 | Japanese Quran (`ja`) | 日本語 | القرآن باليابانية | [2](./tafsir/ja/) | [1](./translation/ja/) |
 | Kannada Quran (`kn`) | ಕನ್ನಡ | القرآن بالكنادية | – | [1](./translation/kn/) |
@@ -113,7 +113,7 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 | Serbian Quran (`sr`) | Srpski | القرآن بالصربية | [2](./tafsir/sr/) | [1](./translation/sr/) |
 | Sinhala Quran (`si`) | සිංහල | القرآن بالسنهالية | [2](./tafsir/si/) | [1](./translation/si/) |
 | Somali Quran (`so`) | Soomaali | القرآن بالصومالية | – | [1](./translation/so/) |
-| Spanish Quran (`es`) | Español | القرآن بالإسبانية | [14](./tafsir/es/) | [3](./translation/es/) |
+| Spanish Quran (`es`) | Español | القرآن بالإسبانية | [10](./tafsir/es/) | [3](./translation/es/) |
 | Swahili Quran (`sw`) | Kiswahili | القرآن بالسواحيلية | – | [2](./translation/sw/) |
 | Swedish Quran (`sv`) | Svenska | القرآن بالسويدية | – | [1](./translation/sv/) |
 | Tagalog (Filipino) Quran (`tl`) | Tagalog | القرآن بالتاغالوغية | [2](./tafsir/tl/) | [1](./translation/tl/) |
@@ -121,8 +121,8 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 | Tamil Quran (`ta`) | தமிழ் | القرآن بالتاميلية | [2](./tafsir/ta/) | [3](./translation/ta/) |
 | Telugu Quran (`te`) | తెలుగు | القرآن بالتيلوغوية | [2](./tafsir/te/) | [1](./translation/te/) |
 | Thai Quran (`th`) | ไทย | القرآن بالتايلاندية | [2](./tafsir/th/) | [1](./translation/th/) |
-| Turkish Quran (`tr`) | Türkçe | القرآن بالتركية | [16](./tafsir/tr/) | [3](./translation/tr/) |
-| Urdu Quran (`ur`) | اردو | القرآن بالأردية | [24](./tafsir/ur/) | [1](./translation/ur/) |
+| Turkish Quran (`tr`) | Türkçe | القرآن بالتركية | [12](./tafsir/tr/) | [3](./translation/tr/) |
+| Urdu Quran (`ur`) | اردو | القرآن بالأردية | [18](./tafsir/ur/) | [1](./translation/ur/) |
 | Uyghur Quran (`ug`) | ئۇيغۇرچە | القرآن بالأويغورية | [2](./tafsir/ug/) | [1](./translation/ug/) |
 | Uzbek Quran (`uz`) | O'zbekcha | القرآن بالأوزبكية | [2](./tafsir/uz/) | [2](./translation/uz/) |
 | Vietnamese Quran (`vi`) | Tiếng Việt | القرآن بالفيتنامية | [2](./tafsir/vi/) | [1](./translation/vi/) |
@@ -130,12 +130,11 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 
 ## 📚 Full list | القائمة الكاملة
 
-<details><summary><b>Arabic</b> · العربية · العربية (118)</summary>
+<details><summary><b>Arabic</b> · العربية · العربية (102)</summary>
 
 - tafsir: `abu-bakr-jabir-al-jazairi` (Abu Bakr Jabir Al-Jazairi)
 - tafsir: `adwa-al-bayan` (Adwa' Al-Bayan)
 - tafsir: `al-bahr-al-muhit` (Al-Bahr Al-Muhit)
-- tafsir: `al-basit` (Al-Basit)
 - tafsir: `al-dur-al-masun-lil-samin-al-halabi` (Al Dur Al Masun Lil Samin Al Halabi)
 - tafsir: `al-durr-al-manthur` (Al-Durr Al-Manthur)
 - tafsir: `al-i-rab-al-muyassar` (Iraab Al-Muyassar)
@@ -144,9 +143,6 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 - tafsir: `al-lubab-fi-ulum-al-kitab` (Al Lubab fi Ulum Al Kitab)
 - tafsir: `al-muharrar-al-wajiz-ibn-atiyyah` (Al-Muharrar Al-Wajiz Ibn Atiyyah)
 - tafsir: `al-muyassar-fi-al-gharib` (Al-Muyassar fi Al-Gharib)
-- tafsir: `al-nashr-li-ibn-al-jazari` (Al Nashr li Ibn Al Jazari)
-- tafsir: `al-qira-at-al-mawsoo-ah-al-qur-aniyyah` (Al Qira'at Al Mawsoo'ah Al Qur'aniyyah)
-- tafsir: `al-wajiz-wahidi` (Al-Wajiz Wahidi)
 - tafsir: `alrab-al-quran-li-da-as` (Alrab Al-Quran li-Da'as)
 - tafsir: `ar-tafseer-al-qurtubi` (Tafseer Al Qurtubi)
 - tafsir: `ar-tafseer-al-saddi` (Tafseer Al Saadi - Arabic)
@@ -164,7 +160,6 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 - tafsir: `ar-tafsir-ibn-kathir` (Tafsir Ibn Kathir)
 - tafsir: `ar-tafsir-muyassar` (Tafsir Muyassar)
 - tafsir: `asseraj-fi-bayan-gharib-alquran` (Asseraj fi Bayan Gharib AlQuran)
-- tafsir: `ayah-dependency-graphs` (Ayah Dependency Graphs)
 - tafsir: `baghawi` (تفسير البغوي)
 - tafsir: `fath-al-bayan-li-al-qanuji` (Fath Al-Bayan li Al-Qanuji)
 - tafsir: `fath-al-qadir-al-shawkani` (Fath Al-Qadir Al-Shawkani)
@@ -182,11 +177,9 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 - tafsir: `quranhub-ar.asseraj` (السراج في بيان غريب القرآن)
 - tafsir: `quranhub-ar.baghawi` (تفسير البغوي)
 - tafsir: `quranhub-ar.bahrmuhit` (البحر المحيط)
-- tafsir: `quranhub-ar.basit` (البسيط)
 - tafsir: `quranhub-ar.biqai` (نظم الدرر للبقاعي)
 - tafsir: `quranhub-ar.daas` (إعراب القرآن لدعاس)
 - tafsir: `quranhub-ar.durmasun` (الدر المصون للسمين الحلبي)
-- tafsir: `quranhub-ar.ibnabihatim` (تفسير ابن أبي حاتم)
 - tafsir: `quranhub-ar.ibnabizamanin` (تفسير ابن أبي زمنين)
 - tafsir: `quranhub-ar.ibnashur` (تفسير ابن عاشور)
 - tafsir: `quranhub-ar.ibnatiyyah` (المحرر الوجيز لابن عطية)
@@ -208,17 +201,12 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 - tafsir: `quranhub-ar.muyassar` (التفسير الميسر المجمع)
 - tafsir: `quranhub-ar.muyassarghareeb` (الميسر في الغريب)
 - tafsir: `quranhub-ar.nasafi` (تفسير النسفي)
-- tafsir: `quranhub-ar.nashrijazari` (النشر لابن الجزري)
-- tafsir: `quranhub-ar.osaimi` (تفسير الفاتحة للشيخ صالح العصيمي)
 - tafsir: `quranhub-ar.qanuji` (فتح البيان للقنوجي)
 - tafsir: `quranhub-ar.qasimi` (محاسن التأويل للقاسمي)
-- tafsir: `quranhub-ar.qatayba` (غريب القرآن لابن قتيبة)
-- tafsir: `quranhub-ar.qiraat` (القراءات الموسوعة القرآنية)
 - tafsir: `quranhub-ar.qurtubi` (تفسير القرطبي)
 - tafsir: `quranhub-ar.razi` (تفسير الرازي)
 - tafsir: `quranhub-ar.sabouni` (مختصر تفسير ابن كثير)
 - tafsir: `quranhub-ar.saddi` (تفسير السعدي)
-- tafsir: `quranhub-ar.samani` (تفسير السمعاني)
 - tafsir: `quranhub-ar.samarqandi` (تفسير السمرقندي)
 - tafsir: `quranhub-ar.shawkani` (تفسير فتح القدير للشوكاني)
 - tafsir: `quranhub-ar.suyuti` (الدر المنثور في التفسير بالمأثور)
@@ -235,29 +223,23 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 - tafsir: `tadabbur-wa-amal` (Tadabbur wa 'Amal)
 - tafsir: `tafsir-abi-al-su-ood` (Tafsir Abi Al-Suaood)
 - tafsir: `tafsir-al-alusi` (Tafsir Al-Alusi)
-- tafsir: `tafsir-al-baydawi` (Tafsir Al-Baydawi)
 - tafsir: `tafsir-al-mawardi` (Tafsir Al-Mawardi)
 - tafsir: `tafsir-al-nasafi` (Tafsir Al-Nasafi)
 - tafsir: `tafsir-al-razi` (Tafsir Al-Razi)
-- tafsir: `tafsir-al-sam-ani` (Tafsir Al-Sam'ani)
 - tafsir: `tafsir-al-samarqandi` (Tafsir Al-Samarqandi)
-- tafsir: `tafsir-ibn-abi-hatim` (Tafsir Ibn Abi Hatim)
 - tafsir: `tafsir-ibn-abi-zamanin` (Tafsir Ibn Abi Zamanin)
 - tafsir: `tafsir-ibn-al-jawzi` (Tafsir Ibn Al-Jawzi)
 - tafsir: `tafsir-ibn-al-qayyim` (Tafsir Ibn Al-Qayyim)
 - tafsir: `tafsir-ibn-juzay` (Tafsir Ibn Juzay)
-- tafsir: `tafsir-ibn-uthaymeen` (Tafsir Ibn Uthaymeen)
 - tafsir: `tafsir-makhi` (Tafsir Makhi)
 - tafsir: `tahlil-kalimat-al-qur-an` (Tahlil Kalimat al-Qur'an)
 - tafsir: `wasit-tantawi` (تفسير الوسيط لطنطاوي)
 
 </details>
 
-<details><summary><b>English</b> · English · الإنجليزية (29)</summary>
+<details><summary><b>English</b> · English · الإنجليزية (23)</summary>
 
 - tafsir: `en-al-jalalayn` (Al-Jalalayn)
-- tafsir: `en-al-qushairi-tafsir` (Al Qushairi Tafsir)
-- tafsir: `en-kashani-tafsir` (Kashani Tafsir)
 - tafsir: `en-tafisr-ibn-kathir` (Tafsir Ibn Kathir)
 - tafsir: `en-tafsir-al-mukhtasar` (English Al-Mukhtasar)
 - tafsir: `en-tafsir-al-tustari` (Tafsir al-Tustari)
@@ -270,14 +252,10 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 - tafsir: `quranhub-en.maarifulquran` (معارف القرآن)
 - tafsir: `quranhub-en.mukhtasar` (المختصر في التفسير)
 - tafsir: `quranhub-en.muyassar` (التفسير الميسر المجمع)
-- tafsir: `quranhub-en.muyassarghareeb` (الميسر في الغريب)
-- tafsir: `quranhub-en.osaimi` (تفسير الفاتحة للشيخ صالح العصيمي)
-- tafsir: `quranhub-en.qatayba` (غريب القرآن لابن قتيبة)
 - tafsir: `quranhub-en.qurtubi` (تفسير القرطبي)
 - tafsir: `quranhub-en.saddi` (تفسير السعدي)
 - tafsir: `quranhub-en.tabari` (تفسير الطبري)
 - tafsir: `quranhub-en.tanwiralmiqbas` (تنوير المقباس من تفسير بن عباس)
-- tafsir: `quranhub-en.tazkirulquran` (تذكرة القرآن)
 - tafsir: `quranhub-en.wasit` (التفسير الوسيط)
 - tafsir: `tafsir-al-jalalayn` (Tafsir Al Jalalayn - English)
 - tafsir: `tazkirul-quran-en` (Tazkirul Quran(Maulana Wahiduddin Khan))
@@ -331,19 +309,16 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 
 </details>
 
-<details><summary><b>Bengali (Bangla)</b> · বাংলা · البنغالية (12)</summary>
+<details><summary><b>Bengali (Bangla)</b> · বাংলা · البنغالية (9)</summary>
 
 - tafsir: `bengali-mokhtasar` (Bengali Abridged Explanation of the Quran)
-- tafsir: `bn-tafisr-fathul-majid` (Tafsir Fathul Majid)
 - tafsir: `bn-tafseer-ibn-e-kaseer` (Tafseer ibn Kathir)
 - tafsir: `bn-tafsir-abu-bakr-zakaria` (Tafsir Abu Bakr Zakaria)
 - tafsir: `bn-tafsir-ahsanul-bayaan` (Tafsir Ahsanul Bayaan)
 - tafsir: `quranhub-bn.abubakrzakaria` (تفسير أبو بكر زكريا)
 - tafsir: `quranhub-bn.ahsanulbayaan` (أحسن البيان)
-- tafsir: `quranhub-bn.fathulmajid` (فتح المجيد)
 - tafsir: `quranhub-bn.ibnkathir` (تفسير ابن كثير)
 - tafsir: `quranhub-bn.mukhtasar` (المختصر في التفسير)
-- tafsir: `tafisr-fathul-majid-bn` (Tafsir Fathul Majid)
 - translation: `bengali_rwwad` (Bengali Translation - Rowwad Translation Center)
 
 </details>
@@ -434,19 +409,14 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 
 </details>
 
-<details><summary><b>Indonesian</b> · Bahasa Indonesia · الإندونيسية (19)</summary>
+<details><summary><b>Indonesian</b> · Bahasa Indonesia · الإندونيسية (14)</summary>
 
 - tafsir: `id-tafsir-as-saadi` (Tafsir As-Saadi - Indonesian)
-- tafsir: `in-tafsir-jalalayn` (Tafsir Jalalayn)
 - tafsir: `indonesian-mokhtasar` (Indoniesua Al-Mukhtasar in Interpreting the Noble Quran)
 - tafsir: `quranhub-id.baghawi` (تفسير البغوي)
 - tafsir: `quranhub-id.ibnkathir` (تفسير ابن كثير)
 - tafsir: `quranhub-id.jalalayn` (تفسير الجلالين)
-- tafsir: `quranhub-id.mukhtasar` (المختصر في التفسير)
 - tafsir: `quranhub-id.muyassar` (التفسير الميسر المجمع)
-- tafsir: `quranhub-id.muyassarghareeb` (الميسر في الغريب)
-- tafsir: `quranhub-id.osaimi` (تفسير الفاتحة للشيخ صالح العصيمي)
-- tafsir: `quranhub-id.qatayba` (غريب القرآن لابن قتيبة)
 - tafsir: `quranhub-id.qurtubi` (تفسير القرطبي)
 - tafsir: `quranhub-id.saddi` (تفسير السعدي)
 - tafsir: `quranhub-id.tabari` (تفسير الطبري)
@@ -653,16 +623,12 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 
 </details>
 
-<details><summary><b>Spanish</b> · Español · الإسبانية (17)</summary>
+<details><summary><b>Spanish</b> · Español · الإسبانية (13)</summary>
 
 - tafsir: `quranhub-es.baghawi` (تفسير البغوي)
 - tafsir: `quranhub-es.ibnkathir` (تفسير ابن كثير)
 - tafsir: `quranhub-es.jalalayn` (تفسير الجلالين)
-- tafsir: `quranhub-es.mukhtasar` (المختصر في التفسير)
 - tafsir: `quranhub-es.muyassar` (التفسير الميسر المجمع)
-- tafsir: `quranhub-es.muyassarghareeb` (الميسر في الغريب)
-- tafsir: `quranhub-es.osaimi` (تفسير الفاتحة للشيخ صالح العصيمي)
-- tafsir: `quranhub-es.qatayba` (غريب القرآن لابن قتيبة)
 - tafsir: `quranhub-es.qurtubi` (تفسير القرطبي)
 - tafsir: `quranhub-es.saddi` (تفسير السعدي)
 - tafsir: `quranhub-es.tabari` (تفسير الطبري)
@@ -728,16 +694,12 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 
 </details>
 
-<details><summary><b>Turkish</b> · Türkçe · التركية (19)</summary>
+<details><summary><b>Turkish</b> · Türkçe · التركية (15)</summary>
 
 - tafsir: `quranhub-tr.baghawi` (تفسير البغوي)
 - tafsir: `quranhub-tr.ibnkathir` (تفسير ابن كثير)
 - tafsir: `quranhub-tr.jalalayn` (تفسير الجلالين)
-- tafsir: `quranhub-tr.mukhtasar` (المختصر في التفسير)
 - tafsir: `quranhub-tr.muyassar` (التفسير الميسر المجمع)
-- tafsir: `quranhub-tr.muyassarghareeb` (الميسر في الغريب)
-- tafsir: `quranhub-tr.osaimi` (تفسير الفاتحة للشيخ صالح العصيمي)
-- tafsir: `quranhub-tr.qatayba` (غريب القرآن لابن قتيبة)
 - tafsir: `quranhub-tr.qurtubi` (تفسير القرطبي)
 - tafsir: `quranhub-tr.saddi` (تفسير السعدي)
 - tafsir: `quranhub-tr.tabari` (تفسير الطبري)
@@ -752,24 +714,18 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 
 </details>
 
-<details><summary><b>Urdu</b> · اردو · الأردية (25)</summary>
+<details><summary><b>Urdu</b> · اردو · الأردية (19)</summary>
 
 - tafsir: `quranhub-ur.baghawi` (تفسير البغوي)
 - tafsir: `quranhub-ur.bayanulquran` (بيان القرآن)
 - tafsir: `quranhub-ur.ibnkathir` (تفسير ابن كثير)
 - tafsir: `quranhub-ur.jalalayn` (تفسير الجلالين)
-- tafsir: `quranhub-ur.mukhtasar` (المختصر في التفسير)
 - tafsir: `quranhub-ur.muyassar` (التفسير الميسر المجمع)
-- tafsir: `quranhub-ur.muyassarghareeb` (الميسر في الغريب)
-- tafsir: `quranhub-ur.osaimi` (تفسير الفاتحة للشيخ صالح العصيمي)
-- tafsir: `quranhub-ur.qatayba` (غريب القرآن لابن قتيبة)
 - tafsir: `quranhub-ur.qurtubi` (تفسير القرطبي)
 - tafsir: `quranhub-ur.saddi` (تفسير السعدي)
 - tafsir: `quranhub-ur.tabari` (تفسير الطبري)
 - tafsir: `quranhub-ur.tanwiralmiqbas` (تنوير المقباس من تفسير بن عباس)
-- tafsir: `quranhub-ur.tazkirulquran` (تذكرة القرآن)
 - tafsir: `quranhub-ur.wasit` (التفسير الوسيط)
-- tafsir: `quranhub-ur.zilal` (في ظلال القرآن)
 - tafsir: `tafseer-ibn-e-kaseer-urdu` (Tafsir Ibn Kathir)
 - tafsir: `tafsir-bayan-ul-quran` (Tafsir Bayan ul Quran)
 - tafsir: `tafsir-fe-zalul-quran-syed-qatab` (Fi Zilal al-Quran)
