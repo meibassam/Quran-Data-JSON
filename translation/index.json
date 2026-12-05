@@ -1,0 +1,785 @@
+[
+ {
+  "id": "afar_hamza",
+  "title": "Afar Translation - Mahmoud Abdulqader Hamza",
+  "language": "aa",
+  "language_name": "Afar",
+  "ayahs": 6236,
+  "path": "translation/aa/afar_hamza.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "asante_harun",
+  "title": "Akan Translation (Asante) - Harun Ismail",
+  "language": "ak",
+  "language_name": "Akan (Asante)",
+  "ayahs": 6236,
+  "path": "translation/ak/asante_harun.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "amharic_sadiq",
+  "title": "Amharic Translation - Muhammad Sadiq",
+  "language": "am",
+  "language_name": "Amharic",
+  "ayahs": 6236,
+  "path": "translation/am/amharic_sadiq.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "amharic_zain",
+  "title": "Amharic Translation - Africa Academy",
+  "language": "am",
+  "language_name": "Amharic",
+  "ayahs": 6236,
+  "path": "translation/am/amharic_zain.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "assamese_rafeeq",
+  "title": "Assamese Translation - Rafiqul Islam Habibur-Rahman",
+  "language": "as",
+  "language_name": "Assamese",
+  "ayahs": 6236,
+  "path": "translation/as/assamese_rafeeq.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "azeri_musayev",
+  "title": "Azerbaijani Translation - Ali Khan Musayev",
+  "language": "az",
+  "language_name": "Azerbaijani",
+  "ayahs": 6236,
+  "path": "translation/az/azeri_musayev.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "bengali_rwwad",
+  "title": "Bengali Translation - Rowwad Translation Center",
+  "language": "bn",
+  "language_name": "Bengali (Bangla)",
+  "ayahs": 6236,
+  "path": "translation/bn/bengali_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "bosnian_mihanovich",
+  "title": "Bosnian Translation - Muhammad Mahanovic",
+  "language": "bs",
+  "language_name": "Bosnian",
+  "ayahs": 6236,
+  "path": "translation/bs/bosnian_mihanovich.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "bosnian_rwwad",
+  "title": "Bosnian Translation - Rowwad Translation Centre",
+  "language": "bs",
+  "language_name": "Bosnian",
+  "ayahs": 6236,
+  "path": "translation/bs/bosnian_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "bisayan_rwwad",
+  "title": "Filipino Translation (Bisayan) - Rowwad Translation Center",
+  "language": "ceb",
+  "language_name": "Cebuano",
+  "ayahs": 6236,
+  "path": "translation/ceb/bisayan_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "german_bubenheim",
+  "title": "German Translation - Frank Bubenheim",
+  "language": "de",
+  "language_name": "German",
+  "ayahs": 6236,
+  "path": "translation/de/german_bubenheim.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "german_rwwad",
+  "title": "German Translation - Rowwad Translation Center",
+  "language": "de",
+  "language_name": "German",
+  "ayahs": 6236,
+  "path": "translation/de/german_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "english_hilali_khan",
+  "title": "English Translation - Hilali and Khan",
+  "language": "en",
+  "language_name": "English",
+  "ayahs": 6236,
+  "path": "translation/en/english_hilali_khan.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "english_rwwad",
+  "title": "English Translation - Rowwad Translation Center",
+  "language": "en",
+  "language_name": "English",
+  "ayahs": 6236,
+  "path": "translation/en/english_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "english_saheeh",
+  "title": "English Translation - Noor International Center",
+  "language": "en",
+  "language_name": "English",
+  "ayahs": 6236,
+  "path": "translation/en/english_saheeh.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "spanish_garcia",
+  "title": "Spanish Translation - Isa Garcia",
+  "language": "es",
+  "language_name": "Spanish",
+  "ayahs": 6236,
+  "path": "translation/es/spanish_garcia.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "spanish_montada_eu",
+  "title": "Spanish Translation - Noor International Center",
+  "language": "es",
+  "language_name": "Spanish",
+  "ayahs": 6236,
+  "path": "translation/es/spanish_montada_eu.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "spanish_montada_latin",
+  "title": "Spanish Translation (Latin American) - issued by Noor International",
+  "language": "es",
+  "language_name": "Spanish",
+  "ayahs": 6236,
+  "path": "translation/es/spanish_montada_latin.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "persian_ih",
+  "title": "Persian Translation - Rowwad Translation Center",
+  "language": "fa",
+  "language_name": "Persian (Farsi)",
+  "ayahs": 6236,
+  "path": "translation/fa/persian_ih.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "fulani_rwwad",
+  "title": "Fulani Translation - Rowwad Translation Center",
+  "language": "ff",
+  "language_name": "Fula (Fulani)",
+  "ayahs": 6236,
+  "path": "translation/ff/fulani_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "french_montada",
+  "title": "French translation - Noor International Center",
+  "language": "fr",
+  "language_name": "French",
+  "ayahs": 6236,
+  "path": "translation/fr/french_montada.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "french_rashid",
+  "title": "French Translation - Rachid Maach",
+  "language": "fr",
+  "language_name": "French",
+  "ayahs": 6236,
+  "path": "translation/fr/french_rashid.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "gujarati_omari",
+  "title": "Gujarati Translation - Rabella Al-Omari",
+  "language": "gu",
+  "language_name": "Gujarati",
+  "ayahs": 6236,
+  "path": "translation/gu/gujarati_omari.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "hausa_gummi",
+  "title": "Hausa Translation - Abu Bakr Jumi",
+  "language": "ha",
+  "language_name": "Hausa",
+  "ayahs": 6236,
+  "path": "translation/ha/hausa_gummi.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "hindi_omari",
+  "title": "Hindi Translation - Azizul Haq Al-Omari",
+  "language": "hi",
+  "language_name": "Hindi",
+  "ayahs": 6236,
+  "path": "translation/hi/hindi_omari.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "croatian_rwwad",
+  "title": "Croatian Translation - Rowwad Translation Center",
+  "language": "hr",
+  "language_name": "Croatian",
+  "ayahs": 6236,
+  "path": "translation/hr/croatian_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "indonesian_affairs",
+  "title": "Indonesian Translation - Ministry of Religious Affairs",
+  "language": "id",
+  "language_name": "Indonesian",
+  "ayahs": 6236,
+  "path": "translation/id/indonesian_affairs.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "indonesian_complex",
+  "title": "Indonesian Translation - The Complex",
+  "language": "id",
+  "language_name": "Indonesian",
+  "ayahs": 6236,
+  "path": "translation/id/indonesian_complex.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "indonesian_sabiq",
+  "title": "Indonesian Translation - Sabiq Company",
+  "language": "id",
+  "language_name": "Indonesian",
+  "ayahs": 6236,
+  "path": "translation/id/indonesian_sabiq.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "ita-hamzarobertopic",
+  "title": "Hamza Roberto Piccardo",
+  "language": "it",
+  "language_name": "Italian",
+  "ayahs": 6236,
+  "path": "translation/it/ita-hamzarobertopic.json",
+  "source": "fawazahmed0/quran-api"
+ },
+ {
+  "id": "japanese_saeedsato",
+  "title": "Japanese Translation - Saeed Sato",
+  "language": "ja",
+  "language_name": "Japanese",
+  "ayahs": 6236,
+  "path": "translation/ja/japanese_saeedsato.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "georgian_rwwad",
+  "title": "Georgian Translation",
+  "language": "ka",
+  "language_name": "Georgian",
+  "ayahs": 6236,
+  "path": "translation/ka/georgian_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "khmer_cambodia",
+  "title": "Khmer Translation - Islamic Community Development Association",
+  "language": "km",
+  "language_name": "Khmer (Cambodian)",
+  "ayahs": 6236,
+  "path": "translation/km/khmer_cambodia.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "khmer_rwwad",
+  "title": "Khmer Translation - Rowwad Translation Center",
+  "language": "km",
+  "language_name": "Khmer (Cambodian)",
+  "ayahs": 6236,
+  "path": "translation/km/khmer_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "kannada_hamza",
+  "title": "Kannada Translation - Hamza Butur",
+  "language": "kn",
+  "language_name": "Kannada",
+  "ayahs": 6236,
+  "path": "translation/kn/kannada_hamza.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "kurdish_bamoki",
+  "title": "Kurdish Translation - Muhammad Salih Bamoki",
+  "language": "ku",
+  "language_name": "Kurdish",
+  "ayahs": 6236,
+  "path": "translation/ku/kurdish_bamoki.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "kyrgyz_hakimov",
+  "title": "Kyrgyz Translation - Shamsuddin Hakimov",
+  "language": "ky",
+  "language_name": "Kyrgyz",
+  "ayahs": 6236,
+  "path": "translation/ky/kyrgyz_hakimov.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "lingala_zakaria",
+  "title": "Lingala Translation - Mohammed Balangogo",
+  "language": "ln",
+  "language_name": "Lingala",
+  "ayahs": 6236,
+  "path": "translation/ln/lingala_zakaria.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "lithuanian_rwwad",
+  "title": "Lithuanian Translation - Rowwad Translation Center",
+  "language": "lt",
+  "language_name": "Lithuanian",
+  "ayahs": 6236,
+  "path": "translation/lt/lithuanian_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "maguindanao_rwwad",
+  "title": "Filipino Translation (Maguindanaon) - Rowwad Translation Center",
+  "language": "mdh",
+  "language_name": "Maguindanao",
+  "ayahs": 6236,
+  "path": "translation/mdh/maguindanao_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "macedonian_group",
+  "title": "Macedonian Translation - a group of Macedonian scholars",
+  "language": "mk",
+  "language_name": "Macedonian",
+  "ayahs": 6236,
+  "path": "translation/mk/macedonian_group.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "malayalam_kunhi",
+  "title": "Malayalam Translation - Abdul Hamid Haidar and Kunhi Muhammad",
+  "language": "ml",
+  "language_name": "Malayalam",
+  "ayahs": 6236,
+  "path": "translation/ml/malayalam_kunhi.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "moore_rwwad",
+  "title": "Moore Translation - Rowwad Translation Center",
+  "language": "mos",
+  "language_name": "Mossi (Mooré)",
+  "ayahs": 6236,
+  "path": "translation/mos/moore_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "msa-abdullahmuhamma",
+  "title": "Abdullah Muhammad Basmeih",
+  "language": "ms",
+  "language_name": "Malay",
+  "ayahs": 6236,
+  "path": "translation/ms/msa-abdullahmuhamma.json",
+  "source": "fawazahmed0/quran-api"
+ },
+ {
+  "id": "dutch_center",
+  "title": "Dutch Translation - Rowwad Translation Center",
+  "language": "nl",
+  "language_name": "Dutch",
+  "ayahs": 6236,
+  "path": "translation/nl/dutch_center.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "ankobambara_dayyan",
+  "title": "N'ko Translation - Baba Mamadi",
+  "language": "nqo",
+  "language_name": "N'Ko",
+  "ayahs": 6236,
+  "path": "translation/nqo/ankobambara_dayyan.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "oromo_ababor",
+  "title": "Oromo Translation - Gali Ababor",
+  "language": "om",
+  "language_name": "Oromo",
+  "ayahs": 6236,
+  "path": "translation/om/oromo_ababor.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "oromo_rwwad",
+  "title": "Oromo Translation - Rowwad Translation Center",
+  "language": "om",
+  "language_name": "Oromo",
+  "ayahs": 6236,
+  "path": "translation/om/oromo_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "punjabi_arif",
+  "title": "Punjabi Translation - Arif Haleem",
+  "language": "pa",
+  "language_name": "Punjabi",
+  "ayahs": 6236,
+  "path": "translation/pa/punjabi_arif.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "pashto_rwwad",
+  "title": "Pashto Translation - Rowwad Translation Center",
+  "language": "ps",
+  "language_name": "Pashto",
+  "ayahs": 6236,
+  "path": "translation/ps/pashto_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "portuguese_nasr",
+  "title": "Portuguese Translation - Helmi Nasr",
+  "language": "pt",
+  "language_name": "Portuguese",
+  "ayahs": 6236,
+  "path": "translation/pt/portuguese_nasr.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "ikirundi_gehiti",
+  "title": "Kirundi Translation - Yusuf Gahiti",
+  "language": "rn",
+  "language_name": "Kirundi",
+  "ayahs": 6236,
+  "path": "translation/rn/ikirundi_gehiti.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "romanian_project",
+  "title": "Romanian Translation - Islam4ro.com",
+  "language": "ro",
+  "language_name": "Romanian",
+  "ayahs": 6236,
+  "path": "translation/ro/romanian_project.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "rus-abuadel",
+  "title": "Abu Adel",
+  "language": "ru",
+  "language_name": "Russian",
+  "ayahs": 6236,
+  "path": "translation/ru/rus-abuadel.json",
+  "source": "fawazahmed0/quran-api"
+ },
+ {
+  "id": "rus-elmirkuliev",
+  "title": "Elmir Kuliev",
+  "language": "ru",
+  "language_name": "Russian",
+  "ayahs": 6236,
+  "path": "translation/ru/rus-elmirkuliev.json",
+  "source": "fawazahmed0/quran-api"
+ },
+ {
+  "id": "rus-gordysemyonovic",
+  "title": "Gordy Semyonovich Sablukov",
+  "language": "ru",
+  "language_name": "Russian",
+  "ayahs": 6236,
+  "path": "translation/ru/rus-gordysemyonovic.json",
+  "source": "fawazahmed0/quran-api"
+ },
+ {
+  "id": "rus-ignatyyulianovi",
+  "title": "Ignaty Yulianovich Krachkovsky",
+  "language": "ru",
+  "language_name": "Russian",
+  "ayahs": 6236,
+  "path": "translation/ru/rus-ignatyyulianovi.json",
+  "source": "fawazahmed0/quran-api"
+ },
+ {
+  "id": "rus-magomednuriosma",
+  "title": "Magomed Nuri Osmanovich Osmanov",
+  "language": "ru",
+  "language_name": "Russian",
+  "ayahs": 6236,
+  "path": "translation/ru/rus-magomednuriosma.json",
+  "source": "fawazahmed0/quran-api"
+ },
+ {
+  "id": "rus-ministryofawqaf",
+  "title": "Ministry Of Awqaf, Egypt",
+  "language": "ru",
+  "language_name": "Russian",
+  "ayahs": 6236,
+  "path": "translation/ru/rus-ministryofawqaf.json",
+  "source": "fawazahmed0/quran-api"
+ },
+ {
+  "id": "rus-vporokhova",
+  "title": "V. Porokhova",
+  "language": "ru",
+  "language_name": "Russian",
+  "ayahs": 6236,
+  "path": "translation/ru/rus-vporokhova.json",
+  "source": "fawazahmed0/quran-api"
+ },
+ {
+  "id": "kinyarwanda_assoc",
+  "title": "Kinyarwanda Translation - Rwanda Muslim Association",
+  "language": "rw",
+  "language_name": "Kinyarwanda",
+  "ayahs": 6236,
+  "path": "translation/rw/kinyarwanda_assoc.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "sinhalese_mahir",
+  "title": "Sinhalese Translation - Rowwad Translation Center",
+  "language": "si",
+  "language_name": "Sinhala",
+  "ayahs": 6236,
+  "path": "translation/si/sinhalese_mahir.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "somali_yacob",
+  "title": "Somali Translation - Abdullah Hasan Yaqoub",
+  "language": "so",
+  "language_name": "Somali",
+  "ayahs": 6236,
+  "path": "translation/so/somali_yacob.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "albanian_nahi",
+  "title": "Albanian Translation - Hassan Nahi",
+  "language": "sq",
+  "language_name": "Albanian",
+  "ayahs": 6236,
+  "path": "translation/sq/albanian_nahi.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "albanian_rwwad",
+  "title": "Albanian Translation - Rowwad Translation Center",
+  "language": "sq",
+  "language_name": "Albanian",
+  "ayahs": 6236,
+  "path": "translation/sq/albanian_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "serbian_rwwad",
+  "title": "Serbian Translation - Rowwad Translation Center",
+  "language": "sr",
+  "language_name": "Serbian",
+  "ayahs": 6236,
+  "path": "translation/sr/serbian_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "swedish_rwwad",
+  "title": "Swedish Translation - Rowad Translation",
+  "language": "sv",
+  "language_name": "Swedish",
+  "ayahs": 6236,
+  "path": "translation/sv/swedish_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "swahili_barawani",
+  "title": "Swahili Translation - Ali Mohsin Al-Barwani",
+  "language": "sw",
+  "language_name": "Swahili",
+  "ayahs": 6236,
+  "path": "translation/sw/swahili_barawani.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "swahili_rwwad",
+  "title": "Swahili Translation - Rowad Translation Center",
+  "language": "sw",
+  "language_name": "Swahili",
+  "ayahs": 6236,
+  "path": "translation/sw/swahili_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "tamil_baqavi",
+  "title": "Tamil Translation - Abdulhamid Baqawi",
+  "language": "ta",
+  "language_name": "Tamil",
+  "ayahs": 6236,
+  "path": "translation/ta/tamil_baqavi.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "tamil_omar",
+  "title": "Tamil Translation - Omar Sharif",
+  "language": "ta",
+  "language_name": "Tamil",
+  "ayahs": 6236,
+  "path": "translation/ta/tamil_omar.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "tamil_omar_brief",
+  "title": "Tamil Translation - Omar Sharif - Abridged Version",
+  "language": "ta",
+  "language_name": "Tamil",
+  "ayahs": 6236,
+  "path": "translation/ta/tamil_omar_brief.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "telugu_muhammad",
+  "title": "Telugu Translation - Abdurrahim ibn Muhammad",
+  "language": "te",
+  "language_name": "Telugu",
+  "ayahs": 6236,
+  "path": "translation/te/telugu_muhammad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "tajik_arifi",
+  "title": "Tajiki Translation - Rowwad Translation Center",
+  "language": "tg",
+  "language_name": "Tajik",
+  "ayahs": 6236,
+  "path": "translation/tg/tajik_arifi.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "thai_rwwad",
+  "title": "Thai Translation - Rowwad Translation Center",
+  "language": "th",
+  "language_name": "Thai",
+  "ayahs": 6236,
+  "path": "translation/th/thai_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "tagalog_rwwad",
+  "title": "Filipino Translation (Tagalog) - Rowwad Translation Center",
+  "language": "tl",
+  "language_name": "Tagalog (Filipino)",
+  "ayahs": 6236,
+  "path": "translation/tl/tagalog_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "turkish_rwwad",
+  "title": "Turkish Translation - Rowwad Translation Center",
+  "language": "tr",
+  "language_name": "Turkish",
+  "ayahs": 6236,
+  "path": "translation/tr/turkish_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "turkish_shaban",
+  "title": "Turkish Translation - Shaaban British",
+  "language": "tr",
+  "language_name": "Turkish",
+  "ayahs": 6236,
+  "path": "translation/tr/turkish_shaban.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "turkish_shahin",
+  "title": "Turkish Translation - Dr. Ali Ozek and others",
+  "language": "tr",
+  "language_name": "Turkish",
+  "ayahs": 6236,
+  "path": "translation/tr/turkish_shahin.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "uyghur_saleh",
+  "title": "Uyghur Translation - Muhammad Saleh",
+  "language": "ug",
+  "language_name": "Uyghur",
+  "ayahs": 6236,
+  "path": "translation/ug/uyghur_saleh.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "urdu_junagarhi",
+  "title": "Urdu Translation - Muhammad Junagarhi",
+  "language": "ur",
+  "language_name": "Urdu",
+  "ayahs": 6236,
+  "path": "translation/ur/urdu_junagarhi.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "uzbek_mansour",
+  "title": "Uzbek Translation - Alaauddin Mansour",
+  "language": "uz",
+  "language_name": "Uzbek",
+  "ayahs": 6236,
+  "path": "translation/uz/uzbek_mansour.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "uzbek_rwwad",
+  "title": "Uzbek Translation - Rowwad Translation Center",
+  "language": "uz",
+  "language_name": "Uzbek",
+  "ayahs": 6236,
+  "path": "translation/uz/uzbek_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "vietnamese_rwwad",
+  "title": "Vietnamese Translation - Rowwad Translation Center",
+  "language": "vi",
+  "language_name": "Vietnamese",
+  "ayahs": 6236,
+  "path": "translation/vi/vietnamese_rwwad.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "yoruba_mikail",
+  "title": "Yoruba Translation - Abu Rahimah Mikael",
+  "language": "yo",
+  "language_name": "Yoruba",
+  "ayahs": 6236,
+  "path": "translation/yo/yoruba_mikail.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "chinese_makin",
+  "title": "Chinese Translation - Muhammad Makeen",
+  "language": "zh",
+  "language_name": "Chinese",
+  "ayahs": 6236,
+  "path": "translation/zh/chinese_makin.json",
+  "source": "QuranEnc"
+ },
+ {
+  "id": "chinese_suliman",
+  "title": "Chinese Translation - Muhammad Suleiman",
+  "language": "zh",
+  "language_name": "Chinese",
+  "ayahs": 6236,
+  "path": "translation/zh/chinese_suliman.json",
+  "source": "QuranEnc"
+ }
+]
