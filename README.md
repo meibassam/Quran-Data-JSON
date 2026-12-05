@@ -7,7 +7,7 @@
 [![Languages](https://img.shields.io/badge/Languages-34-orange.svg)](#)
 [![Open Source](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red.svg)](#)
 
-بيانات القرآن الكريم كاملًا (114 سورة، 6236 آية) مع 8 تفاسير معتمدة، مهيأة ومنسقة بصيغة **JSON** لتكون جاهزة للاستخدام المباشر في تطبيقات الجوال، ومواقع الويب، وتطبيقات الخوادم (مثل Node.js) ومشاريع الذكاء الاصطناعي.
+بيانات القرآن الكريم كاملًا (114 سورة، 6236 آية) مع 8 تفاسير معتمدة، مهيأة ومنسقة بصيغة **JSON** لتكون جاهزة للاستخدام المباشر في تطبيقات الجوال، ومواقع الويب، وتطبيقات الخوادم (مثل Node.js) ومشاريع الذكاء الاصطناعي. توجد في مجلد [`quran-with-8-tafsirs/`](./quran-with-8-tafsirs/): نص كل آية مع تفاسيرها الثمانية في ملف واحد لكل سورة.
 
 A comprehensive, structured JSON database for the Holy Quran and its interpretations (Tafsir). Ready to be integrated into Islamic apps, RESTful APIs, and AI models.
 
@@ -23,9 +23,9 @@ A comprehensive, structured JSON database for the Holy Quran and its interpretat
 - **التقسيم الموضوعي (جديد):** ملف واحد يقسم الآيات كلها إلى موضوعات، لكل موضوع مدى آياته ونصه
   وتصنيفه ولونان. التفاصيل في [`topical-division/`](./topical-division/README.md).
 
-## 🌍 كل التفاسير: 278 تفسيرا إضافيا بـ 34 لغة (All tafsirs)
+## 🌍 كل التفاسير: 286 تفسيرا بـ 34 لغة (All tafsirs)
 
-مجلد [`tafsir/`](./tafsir/) يضم 278 تفسيرا وترجمة تفسيرية بـ 34 لغة (110 تفسيرا عربيا، منها البحر المحيط، وفتح القدير، والدر المنثور، والكشاف، والتحرير والتنوير، واللباب، وتفسير ابن عثيمين، وغيرها)، إضافة إلى التفاسير الثمانية في `json-data/`.
+مجلد [`tafsir/`](./tafsir/) يضم 286 تفسيرا وترجمة تفسيرية بـ 34 لغة (118 تفسيرا عربيا، منها التفاسير الثمانية أيضا، منها البحر المحيط، وفتح القدير، والدر المنثور، والكشاف، والتحرير والتنوير، واللباب، وتفسير ابن عثيمين، وغيرها).
 
 - المسار: `tafsir/<اللغة>/<معرف-التفسير>/<رقم-السورة>.json`، مثال: `tafsir/ar/al-bahr-al-muhit/002.json`.
 - الفهرس [`tafsir/index.json`](./tafsir/index.json) فيه لكل تفسير: المعرف، والاسم، واللغة، وعدد الآيات، والمسار.
@@ -74,7 +74,7 @@ colour (7 families) and a detailed colour (21 categories). See [`topical-divisio
 
 ### 📂 هيكلة الملفات
 
-- 114 ملف JSON، ملف واحد لكل سورة، بالتسمية `NNN_اسم-السورة.json` (مثال: `001_al-fatiha.json`).
+- مجلد `quran-with-8-tafsirs/`: 114 ملف JSON، ملف واحد لكل سورة، بالتسمية `NNN_اسم-السورة.json` (مثال: `001_al-fatiha.json`).
 - كل آية تحتوي على: `رقم الآية`، `نص الآية`، ومصفوفة `tafsir` (تضم التفاسير المتاحة لهذه الآية).
 - **تقسيم الآيات يتبع تفسير ابن كثير** (وهو تقسيم المصحف القياسي المتعارف عليه) في كل السور الـ 114.
 - إجمالي عدد الآيات في كل الملفات: **6236 آية** (وهو العدد الصحيح لآيات القرآن الكريم).
@@ -143,7 +143,7 @@ The dataset includes the following trusted interpretations:
 
 ### 📂 File Structure
 
-- 114 JSON files, one per surah, named `NNN_surah-slug.json` (e.g., `001_al-fatiha.json`).
+- Folder `quran-with-8-tafsirs/`: 114 JSON files, one per surah, named `NNN_surah-slug.json` (e.g., `001_al-fatiha.json`).
 - Each ayah contains: `ayah_number`, `text` (Arabic text), and a `tafsir` array (with available commentaries).
 - **Ayah splitting follows Tafsir Ibn Kathir's numbering** (the standard mushaf convention) across all 114 surahs.
 - Total ayahs across all files: **6,236** (the verified correct total for the Quran).

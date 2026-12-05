@@ -250,16 +250,6 @@
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
-  "id": "ar-tafsir-al-tha-alibi-527",
-  "name": "Tafsir Al-Tha'alibi",
-  "author": "Tafsir Al-Tha'alibi",
-  "language": "ar",
-  "ayahs": 6236,
-  "surahs": 114,
-  "path": "tafsir/ar/ar-tafsir-al-tha-alibi-527/",
-  "source": "spa5k/tafsir_api (quran.com)"
- },
- {
   "id": "ar-tafsir-al-tha-alibi",
   "name": "Tafsir Al-Tha'alibi",
   "author": "Tafsir Al-Tha'alibi",
@@ -267,6 +257,16 @@
   "ayahs": 6236,
   "surahs": 114,
   "path": "tafsir/ar/ar-tafsir-al-tha-alibi/",
+  "source": "spa5k/tafsir_api (quran.com)"
+ },
+ {
+  "id": "ar-tafsir-al-tha-alibi-527",
+  "name": "Tafsir Al-Tha'alibi",
+  "author": "Tafsir Al-Tha'alibi",
+  "language": "ar",
+  "ayahs": 6236,
+  "surahs": 114,
+  "path": "tafsir/ar/ar-tafsir-al-tha-alibi-527/",
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
@@ -330,6 +330,16 @@
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
+  "id": "baghawi",
+  "name": "تفسير البغوي",
+  "author": "تفسير البغوي",
+  "language": "ar",
+  "ayahs": 6236,
+  "surahs": 114,
+  "path": "tafsir/ar/baghawi/",
+  "source": "quran-with-8-tafsirs"
+ },
+ {
   "id": "fath-al-bayan-li-al-qanuji",
   "name": "Fath Al-Bayan li Al-Qanuji",
   "author": "Fath Al-Bayan li Al-Qanuji",
@@ -360,6 +370,26 @@
   "source": "spa5k/tafsir_api (quran.com)"
  },
  {
+  "id": "ibn-kathir",
+  "name": "تفسير ابن كثير",
+  "author": "تفسير ابن كثير",
+  "language": "ar",
+  "ayahs": 5741,
+  "surahs": 114,
+  "path": "tafsir/ar/ibn-kathir/",
+  "source": "quran-with-8-tafsirs"
+ },
+ {
+  "id": "jalalayn",
+  "name": "تفسير الجلالين",
+  "author": "تفسير الجلالين",
+  "language": "ar",
+  "ayahs": 6236,
+  "surahs": 114,
+  "path": "tafsir/ar/jalalayn/",
+  "source": "quran-with-8-tafsirs"
+ },
+ {
   "id": "jamia-al-bayan-aliji",
   "name": "Jamia Al-Bayan AlIji",
   "author": "Jamia Al-Bayan AlIji",
@@ -388,6 +418,16 @@
   "surahs": 114,
   "path": "tafsir/ar/mawsoo-at-al-tafsir-al-ma-thoor/",
   "source": "spa5k/tafsir_api (quran.com)"
+ },
+ {
+  "id": "muyassar",
+  "name": "التفسير الميسر",
+  "author": "التفسير الميسر",
+  "language": "ar",
+  "ayahs": 6236,
+  "surahs": 114,
+  "path": "tafsir/ar/muyassar/",
+  "source": "quran-with-8-tafsirs"
  },
  {
   "id": "nazam-al-durar-al-biqa-i",
@@ -930,6 +970,36 @@
   "source": "QuranHub (Misraj AI)"
  },
  {
+  "id": "qurtubi",
+  "name": "تفسير القرطبي",
+  "author": "تفسير القرطبي",
+  "language": "ar",
+  "ayahs": 6175,
+  "surahs": 114,
+  "path": "tafsir/ar/qurtubi/",
+  "source": "quran-with-8-tafsirs"
+ },
+ {
+  "id": "saadi",
+  "name": "تفسير السعدي",
+  "author": "تفسير السعدي",
+  "language": "ar",
+  "ayahs": 6186,
+  "surahs": 114,
+  "path": "tafsir/ar/saadi/",
+  "source": "quran-with-8-tafsirs"
+ },
+ {
+  "id": "tabari",
+  "name": "تفسير الطبري",
+  "author": "تفسير الطبري",
+  "language": "ar",
+  "ayahs": 6234,
+  "surahs": 114,
+  "path": "tafsir/ar/tabari/",
+  "source": "quran-with-8-tafsirs"
+ },
+ {
   "id": "tadabbur-wa-amal",
   "name": "Tadabbur wa 'Amal",
   "author": "Tadabbur wa 'Amal",
@@ -1098,6 +1168,16 @@
   "surahs": 114,
   "path": "tafsir/ar/tahlil-kalimat-al-qur-an/",
   "source": "spa5k/tafsir_api (quran.com)"
+ },
+ {
+  "id": "wasit-tantawi",
+  "name": "تفسير الوسيط لطنطاوي",
+  "author": "تفسير الوسيط لطنطاوي",
+  "language": "ar",
+  "ayahs": 6236,
+  "surahs": 114,
+  "path": "tafsir/ar/wasit-tantawi/",
+  "source": "quran-with-8-tafsirs"
  },
  {
   "id": "assamese-mokhtasar",
