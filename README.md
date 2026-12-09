@@ -1,10 +1,10 @@
-# 📖 Quran JSON: 109 Tafsirs + 87 Translations in 62 Languages | القرآن الكريم JSON: تفاسير وترجمات معاني
+# 📖 Quran JSON: 201 Tafsirs + 87 Translations in 62 Languages | القرآن الكريم JSON: تفاسير وترجمات معاني
 
-[![Tafsirs](https://img.shields.io/badge/Tafsirs-109-orange.svg)](./tafsir/) [![Translations](https://img.shields.io/badge/Translations-87-blue.svg)](./translation/) [![Languages](https://img.shields.io/badge/Languages-62-success.svg)](#-languages--اللغات) ![Ayahs](https://img.shields.io/badge/Ayahs-6236-success.svg) ![Format](https://img.shields.io/badge/Format-JSON-lightgrey.svg)
+[![Tafsirs](https://img.shields.io/badge/Tafsirs-201-orange.svg)](./tafsir/) [![Translations](https://img.shields.io/badge/Translations-87-blue.svg)](./translation/) [![Languages](https://img.shields.io/badge/Languages-62-success.svg)](#-languages--اللغات) ![Ayahs](https://img.shields.io/badge/Ayahs-6236-success.svg) ![Format](https://img.shields.io/badge/Format-JSON-lightgrey.svg)
 
-أكبر مجموعة مفتوحة لبيانات القرآن الكريم بصيغة **JSON**: **109 تفسيرا** و**87 ترجمة لمعاني القرآن** بـ **62 لغة**، تغطي السور الـ 114 كلها، مع تقسيم موضوعي لآيات القرآن. جاهزة لتطبيقات الجوال، ومواقع الويب، والخوادم (Node.js وPython وغيرها)، ومشاريع الذكاء الاصطناعي ومعالجة اللغة.
+أكبر مجموعة مفتوحة لبيانات القرآن الكريم بصيغة **JSON**: **201 تفسيرا** و**87 ترجمة لمعاني القرآن** بـ **62 لغة**، تغطي السور الـ 114 كلها، مع تقسيم موضوعي لآيات القرآن. جاهزة لتطبيقات الجوال، ومواقع الويب، والخوادم (Node.js وPython وغيرها)، ومشاريع الذكاء الاصطناعي ومعالجة اللغة.
 
-The largest open **Quran JSON** dataset on GitHub: **109 tafsirs (Quran commentaries / tafseer)** and **87 Quran translations** in **62 languages**, covering the 114 surahs (chapters) of the Quran, plus a topical division of the Quran. Free to use in Quran apps, websites, REST APIs, chatbots, RAG pipelines and NLP / AI datasets. No API key, no database: just JSON files you can fetch directly.
+The largest open **Quran JSON** dataset on GitHub: **201 tafsirs (Quran commentaries / tafseer)** and **87 Quran translations** in **62 languages**, covering the 114 surahs (chapters) of the Quran, plus a topical division of the Quran. Free to use in Quran apps, websites, REST APIs, chatbots, RAG pipelines and NLP / AI datasets. No API key, no database: just JSON files you can fetch directly.
 
 ---
 
@@ -12,7 +12,7 @@ The largest open **Quran JSON** dataset on GitHub: **109 tafsirs (Quran commenta
 
 | Folder | المحتوى | Content |
 |---|---|---|
-| [`tafsir/`](./tafsir/) | 109 تفسيرا بـ 34 لغة، ملف لكل سورة | 109 tafsirs in 34 languages, one file per surah |
+| [`tafsir/`](./tafsir/) | 201 تفسيرا بـ 34 لغة، ملف لكل سورة | 201 tafsirs in 34 languages, one file per surah |
 | [`translation/`](./translation/) | 87 ترجمة لمعاني القرآن بـ 61 لغة، ملف لكل ترجمة | 87 Quran translations in 61 languages, one file per translation |
 | [`quran-with-8-tafsirs/`](./quran-with-8-tafsirs/) | بيانات القرآن الكريم كاملًا (114 سورة، 6236 آية) مع 8 تفاسير معتمدة، مهيأة ومنسقة بصيغة JSON لتكون جاهزة للاستخدام المباشر في تطبيقات الجوال، ومواقع الويب، وتطبيقات الخوادم (مثل Node.js) ومشاريع الذكاء الاصطناعي | Full Arabic Quran text with 8 classic Arabic tafsirs, one file per surah |
 | [`topical-division/`](./topical-division/) | التقسيم الموضوعي: 1231 موضوعا تغطي كل الآيات، بلونين عام وتفصيلي | Topical division: 1,231 topics covering every ayah, with colour categories |
@@ -41,7 +41,7 @@ surah = requests.get(f"{BASE}/quran-with-8-tafsirs/001_al-fatiha.json").json()
 
 ## 🧩 Data format | شكل البيانات
 
-**`tafsir/<lang>/<tafsir-id>/<NNN>.json`**: one surah of one tafsir (`NNN` = surah number, `001`..`114`). Every tafsir here covers all 114 surahs (كل تفسير هنا يغطي السور الـ114 كلها). Every translation covers all 6,236 ayahs except 3 whose source lost a few ayahs (`afar_hamza` 6234, `lingala_zakaria` and `lithuanian_rwwad` 6235 each; see the note in [`translation/index.json`](./translation/index.json)) (كل ترجمة تغطي الآيات كلها عدا 3 ترجمات فقد مصدرها آيات قليلة). A tafsir may not: some books explain only selected ayahs or difficult words, some sources have gaps. The `ayahs` field in the index and the count in the full list below show how many ayahs each tafsir has text for (عدد الآيات التي لها شرح في كل تفسير مذكور في الفهرس وفي القائمة أدناه). Ayah keys are ayah numbers. Some tafsirs explain a group of ayahs together; in most of them the same text is repeated under every ayah of the group, in some it sits under the first ayah of the group only (بعض التفاسير تشرح عدة آيات معا: في أكثرها يتكرر النص تحت كل آية من المجموعة، وفي بعضها يوضع تحت أول آية فقط).
+**`tafsir/<lang>/<tafsir-id>/<NNN>.json`**: one surah of one tafsir (`NNN` = surah number, `001`..`114`). Most tafsirs cover all 114 surahs; the `surahs` field in the index gives the number for each one (أغلب التفاسير تغطي السور الـ114 كلها، وحقل `surahs` في الفهرس يذكر العدد لكل تفسير). Every translation covers all 6,236 ayahs except 3 whose source lost a few ayahs (`afar_hamza` 6234, `lingala_zakaria` and `lithuanian_rwwad` 6235 each; see the note in [`translation/index.json`](./translation/index.json)) (كل ترجمة تغطي الآيات كلها عدا 3 ترجمات فقد مصدرها آيات قليلة). A tafsir may not: some books explain only selected ayahs or difficult words, some sources have gaps. The `ayahs` field in the index and the count in the full list below show how many ayahs each tafsir has text for (عدد الآيات التي لها شرح في كل تفسير مذكور في الفهرس وفي القائمة أدناه). Ayah keys are ayah numbers. Some tafsirs explain a group of ayahs together; in most of them the same text is repeated under every ayah of the group, in some it sits under the first ayah of the group only (بعض التفاسير تشرح عدة آيات معا: في أكثرها يتكرر النص تحت كل آية من المجموعة، وفي بعضها يوضع تحت أول آية فقط).
 
 ```json
 {"tafsir":"تفسير ابن كثير","author":"Ibn Kathir | ابن كثير","language":"ar","surah":1,"ayahs":{"1":"...","2":"..."}}
@@ -65,7 +65,7 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 
 | Language | Native | In its language · بلغتها | Tafsirs | Translations |
 |---|---|---|---|---|
-| Arabic Quran (`ar`) | العربية | القرآن بالعربية | [56](./tafsir/ar/) | – |
+| Arabic Quran (`ar`) | العربية | القرآن بالعربية | [148](./tafsir/ar/) | – |
 | English Quran (`en`) | English | Quran in English | [7](./tafsir/en/) | [3](./translation/en/) |
 | Afar Quran (`aa`) | Qafaraf | Qur'aan · Qafaraf | – | [1](./translation/aa/) |
 | Akan (Asante) Quran (`ak`) | Akan | Kur'an · Akan | – | [1](./translation/ak/) |
@@ -130,7 +130,7 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 
 ## 📚 Full list | القائمة الكاملة
 
-<details><summary><b>Arabic</b> · العربية · العربية (56)</summary>
+<details><summary><b>Arabic</b> · العربية · العربية (148)</summary>
 
 - tafsir: `abu-bakr-jabir-al-jazairi` (Abu Bakr Jabir Al-Jazairi) · 6234/6236 ayahs · Source gap: the source has no text for 57:26-27; 57:28 is explained together with 57:29 (the same text is under both) | نقص في المصدر: لا يوجد نص للآيتين 57:26-27؛ والآية 57:28 شرحت مع الآية 57:29 (النص نفسه تحت الآيتين)
 - tafsir: `adwa-al-bayan` (Adwa' Al-Bayan) · 2320/6236 ayahs · Partial by design: the author did not comment on every ayah | ناقص بطبيعة الكتاب: المؤلف لم يشرح كل آية
@@ -188,6 +188,98 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 - tafsir: `tafsir-makhi` (Tafsir Makhi) · 6219/6236 ayahs · Some ayahs have no separate entry in the source; some are explained with the ayah before them | بعض الآيات ليس لها شرح مستقل في المصدر، وبعضها شرح مع الآية التي قبلها
 - tafsir: `tahlil-kalimat-al-qur-an` (Tahlil Kalimat al-Qur'an) · 6236/6236 ayahs
 - tafsir: `wasit-tantawi` (تفسير الوسيط لطنطاوي) · 6236/6236 ayahs
+- tafsir: `quranpedia-tafsir-27775` (آراء ابن حزم الظاهري في التفسير · أبو محمد علي بن أحمد بن سعيد بن حزم الأندلسي القرطبي الظاهري) · 228/6236 ayahs · 18 surahs
+- tafsir: `quranpedia-tafsir-27773` (أحكام القرآن · الجصاص) · 955/6236 ayahs · 80 surahs
+- tafsir: `quranpedia-tafsir-27780` (أحكام القرآن · ابن العربي) · 891/6236 ayahs · 101 surahs
+- tafsir: `quranpedia-tafsir-27781` (أحكام القرآن · ابن الفرس) · 707/6236 ayahs · 83 surahs
+- tafsir: `quranpedia-tafsir-78` (أحكام القرآن · أحمد بن الحسين بن علي بن موسى الخُسْرَوْجِردي الخراساني) · 198/6236 ayahs · 43 surahs
+- tafsir: `quranpedia-tafsir-315` (أحكام القرآن للكيا الهراسي · علي بن محمد بن علي) · 1465/6236 ayahs · 64 surahs
+- tafsir: `quranpedia-asbab-2919` (أسباب نزول القرآن - الواحدي · ) · 564/6236 ayahs · 82 surahs
+- tafsir: `quranpedia-tafsir-319` (أنوار التنزيل وأسرار التأويل · ناصر الدين أبو سعيد عبد الله بن عمر بن محمد الشيرازي البيضاو) · 6236/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-384` (أوضح التفاسير · محمد محمد عبد اللطيف بن الخطيب) · 5204/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-54` (أيسر التفاسير · أسعد محمود حومد) · 6106/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-e3rab-316` (إعراب القرآن · مجموعة من المؤلفين) · 6232/6236 ayahs · 113 surahs
+- tafsir: `quranpedia-e3rab-318` (إعراب القرآن · أبو جعفر  أحمد بن محمد بن إسماعيل المصري النحوي) · 5911/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-323` (إيجاز البيان عن معاني القرآن · أبو القاسم محمود بن أبي الحسن (علي) بن الحسين النيسابورىّ ال) · 4730/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-559` (الأساس في التفسير · سعيد بن محمد ديب بن محمود حوَّى النعيمي) · 6233/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-nasekh-2391` (الإيضاح لناسخ القرآن ومنسوخه · أبو محمد مكي بن أبي طالب حَمّوش بن محمد بن مختار القيسي القي) · 182/6236 ayahs · 52 surahs
+- tafsir: `quranpedia-e3rab-309` (التبيان في إعراب القرآن · أبو البقاء محبّ الدين عبد الله بن الحسين بن عبد الله العكبري) · 4992/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27784` (التبيان في تفسير غريب القرآن · أبو العباس) · 1925/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-475` (التفسير البسيط · أبو الحسن علي بن أحمد بن محمد بن علي الواحدي) · 4009/6236 ayahs · 110 surahs
+- tafsir: `quranpedia-tafsir-361` (التفسير البياني لما في سورة النحل من دقائق المعاني · سامي وديع عبد الفتاح شحادة القدومي) · 131/6236 ayahs · 2 surahs
+- tafsir: `quranpedia-tafsir-330` (التفسير الحديث · محمد عزة بن عبد الهادي دروزة) · 6111/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-333` (التفسير القرآني للقرآن · عبد الكريم يونس الخطيب) · 6236/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-306` (التفسير المنير · وهبة بن مصطفى الزحيلي الدمشقي) · 6236/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-320` (التفسير الواضح · محمد محمود حجازي) · 6236/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-70` (التفسير الوسيط · وهبة بن مصطفى الزحيلي الدمشقي) · 2706/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-462` (التقييد الكبير للبسيلي · أبو العباس أحمد بن محمد بن أحمد البسيلي التونسي) · 162/6236 ayahs · 4 surahs
+- tafsir: `quranpedia-tafsir-27802` (التيسير في أحاديث التفسير · المكي الناصري) · 3966/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27787` (السراج المنير في الإعانة على معرفة بعض معاني كلام ربنا الحكيم الخبير · الشربيني) · 6231/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27808` (الصحيح المسبور من التفسير بالمأثور · بشير ياسين) · 4775/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27763` (الصراط المستقيم في تبيان القرآن الكريم · نور الدين أحمد بن محمد بن خضر العمري الشافعي الكازروني) · 6227/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27797` (العذب النمير من مجالس الشنقيطي في التفسير · الشنقيطي - العذب النمير) · 426/6236 ayahs · 5 surahs
+- tafsir: `quranpedia-e3rab-180` (المجتبى من مشكل إعراب القرآن الكريم · أحمد بن محمد الخراط) · 5928/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-asbab-460` (المحرر في أسباب نزول القرآن من خلال الكتب التسعة · خالد بن سليمان المزيني) · 198/6236 ayahs · 59 surahs
+- tafsir: `quranpedia-tafsir-27794` (المصحف المفسّر · فريد وجدي) · 6090/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27810` (المنتخب في تفسير القرآن الكريم · المنتخب) · 6120/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-335` (الموسوعة القرآنية · إبراهيم بن إسماعيل الأبياري) · 6236/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27762` (النهر الماد من البحر المحيط · أبو حيان أثير الدين محمد بن يوسف بن علي بن يوسف بن حيان الأن) · 6227/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-72` (الوجيز في تفسير الكتاب العزيز · أبو الحسن علي بن أحمد بن محمد بن علي الواحدي) · 6236/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-325` (بيان المعاني · عبد القادر بن ملّا حويش السيد محمود آل غازي العاني) · 6168/6236 ayahs · 112 surahs
+- tafsir: `quranpedia-tafsir-27761` (تذكرة الاريب في تفسير الغريب · جمال الدين أبو الفرج عبد الرحمن بن علي بن محمد الجوزي) · 3359/6236 ayahs · 113 surahs
+- tafsir: `quranpedia-tafsir-328` (تفسير آيات الأحكام للسايس · محمد علي السايس) · 321/6236 ayahs · 29 surahs
+- tafsir: `quranpedia-tafsir-149` (تفسير ابن أبي حاتم · أبو محمد عبد الرحمن بن محمد بن إدريس بن المنذر التميمي) · 3970/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27772` (تفسير ابن المنذر · ابن المنذر) · 288/6236 ayahs · 3 surahs
+- tafsir: `quranpedia-tafsir-27774` (تفسير ابن خويز منداد · ابن خويزمنداد) · 91/6236 ayahs · 24 surahs
+- tafsir: `quranpedia-tafsir-555` (تفسير ابن عرفة · أبو عبد الله محمد بن محمد ابن عرفة الورغمي التونسي المالكي) · 1430/6236 ayahs · 88 surahs
+- tafsir: `quranpedia-tafsir-27765` (تفسير الإمام مالك · أبو عبد الله مالك بن أنس الأصبحي المدني) · 587/6236 ayahs · 96 surahs
+- tafsir: `quranpedia-tafsir-547` (تفسير الراغب الأصفهاني · أبو القاسم الحسين بن محمد المعروف بالراغب الأصفهانى) · 675/6236 ayahs · 6 surahs
+- tafsir: `quranpedia-tafsir-134` (تفسير السمعاني · أبو المظفر منصور بن محمد بن عبد الجبار المروزي السمعاني الشا) · 6014/6236 ayahs · 113 surahs
+- tafsir: `quranpedia-tafsir-27767` (تفسير الشافعي · الشافعي أبو عبد الله محمد بن إدريس بن العباس بن عثمان بن شاف) · 302/6236 ayahs · 64 surahs
+- tafsir: `quranpedia-tafsir-27803` (تفسير الشعراوي · الشعراوي) · 4874/6236 ayahs · 61 surahs
+- tafsir: `quranpedia-tafsir-108` (تفسير العز بن عبد السلام · عز الدين عبد العزيز بن عبد السلام بن أبي القاسم بن الحسن الس) · 3712/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27770` (تفسير القرآن · الصنعاني) · 2099/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27804` (تفسير القرآن الكريم · محمد بن صالح بن محمد عثيمين المقبل الوهيبي التميمي) · 1154/6236 ayahs · 32 surahs
+- tafsir: `quranpedia-tafsir-27805` (تفسير القرآن الكريم · عبد الله محمود شحاتة) · 6133/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-334` (تفسير المراغي · أحمد بن مصطفى المراغي) · 6236/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27791` (تفسير المنار · رشيد رضا) · 1648/6236 ayahs · 12 surahs
+- tafsir: `quranpedia-tafsir-27759` (تفسير النسائي · أبو عبد الرحمن أحمد بن شعيب بن علي الخراساني) · 590/6236 ayahs · 106 surahs
+- tafsir: `quranpedia-tafsir-27758` (تفسير سفيان الثوري · عبد الله سفيان بن سعيد بن مسروق الثوري الكوفي) · 634/6236 ayahs · 49 surahs
+- tafsir: `quranpedia-tafsir-409` (تفسير غريب القرآن - الكواري · كَامِلَة بنت محمد الكَوارِي) · 2228/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-269` (تفسير مجاهد · أبو الحجاج مجاهد بن جبر التابعي المكي القرشي المخزومي) · 1537/6236 ayahs · 112 surahs
+- tafsir: `quranpedia-tafsir-27755` (تفسير مقاتل بن سليمان · أبو الحسن مقاتل بن سليمان بن بشير الأزدي البلخى) · 6236/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27766` (تفسير يحيى بن سلام · يحيى بن سلام بن أبي ثعلبة) · 1880/6236 ayahs · 21 surahs
+- tafsir: `quranpedia-tafsir-363` (تنوير المقباس من تفسير ابن عباس · محمد بن يعقوب بن محمد بن إبراهيم بن عمر) · 6185/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-1` (تيسير التفسير · إبراهيم القطان) · 6236/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-1575` (تيسير العلي القدير لاختصار تفسير ابن كثير · محمد نسيب بن عبد الرزاق بن محيي الدين الرفاعي الحلبي) · 1897/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27776` (جهود ابن عبد البر في التفسير · أبو عمر يوسف بن عبد الله بن محمد بن عبد البر النمري القرطبي) · 430/6236 ayahs · 87 surahs
+- tafsir: `quranpedia-tafsir-27779` (جهود الإمام الغزالي في التفسير · أبو حامد محمد بن محمد  بن محمد الغزالي الطوسي الشافعي) · 873/6236 ayahs · 106 surahs
+- tafsir: `quranpedia-tafsir-27782` (جهود القرافي في التفسير · أبو العباس شهاب الدين أحمد بن إدريس بن عبد الرحمن الصنهاجي ا) · 804/6236 ayahs · 103 surahs
+- tafsir: `quranpedia-tafsir-27757` (حاشية الصاوي على تفسير الجلالين · أحمد بن محمد الصّاوي المالكي الخلوتي) · 6224/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-499` (حدائق الروح والريحان في روابي علوم القرآن · محمد الأمين بن عبد الله بن يوسف بن حسن الأرمي العلوي الهرري ) · 4931/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-900` (روائع البيان في تفسير آيات الأحكام · محمد علي بن الشيخ جميل الصابوني الحلبي) · 70/6236 ayahs · 21 surahs
+- tafsir: `quranpedia-tafsir-336` (روح البيان · إسماعيل حقي بن مصطفى الإستانبولي الحنفي الخلوتي , المولى أبو) · 6236/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27798` (زهرة التفاسير · أبو زهرة) · 3225/6236 ayahs · 27 surahs
+- tafsir: `quranpedia-tafsir-27801` (صفوة البيان لمعاني القرآن · حسنين مخلوف) · 4088/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-160` (صفوة التفاسير · محمد علي بن الشيخ جميل الصابوني الحلبي) · 6236/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-461` (غاية الأماني في تفسير الكلام الرباني · شهاب الدين أحمد بن إسماعيل بن عثمان الكوراني الشافعيّ ثم الح) · 1448/6236 ayahs · 62 surahs
+- tafsir: `quranpedia-tafsir-337` (غرائب القرآن ورغائب الفرقان · نظام الدين الحسن بن محمد بن حسين القمي النيسابوري) · 6236/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27764` (غريب القرآن · زيد بن علي) · 2327/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-341` (غريب القرآن · أبو محمد عبد الله بن مسلم بن قتيبة الدينَوَريّ) · 4051/6236 ayahs · 112 surahs
+- tafsir: `quranpedia-tafsir-27786` (فتح الرحمن بكشف ما يلتبس في القرآن · زكريا بن محمد بن أحمد بن زكريا الأنصاري) · 1111/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27806` (فتح الرحمن في تفسير القرآن · تعيلب) · 6018/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-557` (فتح الرحمن في تفسير القرآن · أبو اليمن مجير الدين عبد الرحمن بن محمد بن عبد الرحمن العليم) · 3093/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27760` (كتاب نزهة القلوب · أبى بكر السجستاني) · 1885/6236 ayahs · 111 surahs
+- tafsir: `quranpedia-tafsir-27756` (كشف التنزيل في تحقيق المباحث والتأويل · أبو بكر الحداد اليمني) · 6229/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-507` (لباب التأويل في معاني التنزيل · أبو الحسن علاء الدين علي بن محمد بن إبراهيم بن عمر الشيحي) · 6059/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-348` (مجاز القرآن · أبو عبيدة معمر بن المثنى التيمى البصري) · 4783/6236 ayahs · 105 surahs
+- tafsir: `quranpedia-tafsir-27792` (مجالس التذكير من كلام الحكيم الخبير · عبد الحميد محمد بن باديس الصنهاجي) · 99/6236 ayahs · 15 surahs
+- tafsir: `quranpedia-tafsir-299` (مراح لبيد لكشف معنى القرآن المجيد · محمد بن عمر نووي الجاوي البنتني إقليما) · 629/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27768` (معاني القرآن · أبو زكريا يحيى بن زياد بن عبد الله بن منظور الديلمي الفراء) · 2953/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-27771` (معاني القرآن · الأخفش) · 1193/6236 ayahs · 107 surahs
+- tafsir: `quranpedia-tafsir-546` (معاني القرآن وإعرابه للزجاج · أبو إسحاق  إبراهيم بن السري بن سهل) · 1812/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-2013` (معاني الكلمات من كتاب السراج في بيان غريب القرآن · محمد الخضيري) · 3648/6236 ayahs · 114 surahs
+- tafsir: `quranpedia-tafsir-183` (نيل المرام من تفسير آيات الأحكام · أبو الطيب محمد صديق خان بن حسن بن علي ابن لطف الله الحسيني ا) · 463/6236 ayahs · 35 surahs
 
 </details>
 
@@ -642,7 +734,7 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 
 ## 🔗 Sources | المصادر
 
-- Tafsirs: [spa5k/tafsir_api](https://github.com/spa5k/tafsir_api) (quran.com), QuranHub (Misraj AI), and a local Tafsir-main copy for `de-tafsir-al-quran-al-karim`.
+- Tafsirs: [spa5k/tafsir_api](https://github.com/spa5k/tafsir_api) (quran.com), QuranHub (Misraj AI), a local Tafsir-main copy for `de-tafsir-al-quran-al-karim`, and [Quranpedia](https://quranpedia.net) (الموسوعة القرآنية), dump version 2026-12-01, for the `quranpedia-*` tafsirs.
 - Translations: [QuranEnc](https://quranenc.com) (موسوعة القرآن الكريم) and [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api).
 - Arabic text and 8 tafsirs in `quran-with-8-tafsirs/`: collected and aligned by the repository owner.
 
@@ -657,6 +749,7 @@ The repository's own work (folder structure, JSON layout, index files, alignment
 | [QuranEnc](https://quranenc.com/en/home/api/) (78 translations · 78 ترجمة) | Re-publishing is allowed without modifying, adding to or deleting the content, naming QuranEnc.com as the source, keeping the version number (in each file's `meta.version`), and updating to the latest version. يسمح باعادة النشر دون تعديل او اضافة او حذف، مع ذكر QuranEnc.com مصدرا، وابقاء رقم الطبعة (في `meta.version` داخل كل ملف)، والتحديث الى آخر طبعة. |
 | [spa5k/tafsir_api](https://github.com/spa5k/tafsir_api) (96 tafsirs · 96 تفسيرا) | MIT License. رخصة MIT. |
 | [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api) (9 translations · 9 ترجمات) | The Unlicense (public domain). رخصة Unlicense (ملكية عامة). |
+| [Quranpedia](https://quranpedia.net/dumps) (92 tafsirs · 92 تفسيرا), version 2026-12-01 | Republishing requires naming Quranpedia.net as the source with a link and the dump version. يلزم ذكر «الموسوعة القرآنية quranpedia.net» مصدرا مع الرابط ورقم الاصدار. |
 | QuranHub (Misraj AI), Tafsir-main, `quran-with-8-tafsirs/` | The terms of their original publishers. شروط ناشريها الاصليين. |
 
 If you republish a text, follow the terms of its source. من يعيد نشر نص فليتبع شروط مصدره.
