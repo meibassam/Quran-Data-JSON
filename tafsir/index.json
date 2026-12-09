@@ -1236,7 +1236,7 @@
   "surahs": 114,
   "path": "tafsir/ar/quranpedia-tafsir-149/",
   "source": "Quranpedia (quranpedia.net)",
-  "note": "Quranpedia book 149, dump 2026-12-01; edition: الثالثة · مكتبة نزار مصطفى الباز - المملكة العربية السعودية; 3970/6236 ayahs have text; a group of ayahs explained together has its text under the first ayah of the group only | النص المشترك لعدة آيات تحت أول آية منها فقط"
+  "note": "Quranpedia book 149, dump 2026-12-01; edition: الثالثة · مكتبة نزار مصطفى الباز - المملكة العربية السعودية; 3970/6236 ayahs have text; a group of ayahs explained together has its text under the first ayah of the group only | النص المشترك لعدة آيات تحت أول آية منها فقط; removed from 113:1 the reference list and indexes after the end of the book (source pp. 3476-3480 and volumes 11-13) | حذف من 113:1 قائمة المراجع والفهارس بعد «تم الكتاب» (ص 3476-3480 والاجزاء 11-13 في المصدر)"
  },
  {
   "id": "quranpedia-tafsir-1575",
@@ -1874,7 +1874,7 @@
   "surahs": 114,
   "path": "tafsir/ar/quranpedia-tafsir-335/",
   "source": "Quranpedia (quranpedia.net)",
-  "note": "Quranpedia book 335, dump 2026-12-01; edition: مؤسسة سجل العرب; 6236/6236 ayahs have text; a group of ayahs explained together has its text under the first ayah of the group only | النص المشترك لعدة آيات تحت أول آية منها فقط"
+  "note": "Quranpedia book 335, dump 2026-12-01; edition: مؤسسة سجل العرب; 6236/6236 ayahs have text; a group of ayahs explained together has its text under the first ayah of the group only | النص المشترك لعدة آيات تحت أول آية منها فقط; removed from 114:1 the rest of the book (biography of the Prophet, history, qira'at; source volumes 1-9) | حذف من 114:1 بقية الكتاب (السيرة والتاريخ والقراءات، الاجزاء 1-9 في المصدر)"
  },
  {
   "id": "quranpedia-tafsir-336",
@@ -1995,7 +1995,7 @@
   "surahs": 110,
   "path": "tafsir/ar/quranpedia-tafsir-475/",
   "source": "Quranpedia (quranpedia.net)",
-  "note": "Quranpedia book 475, dump 2026-12-01; edition: الأولى · عمادة البحث العلمي - جامعة الإمام محمد بن سعود الإسلامية.; 4009/6236 ayahs have text; a group of ayahs explained together has its text under the first ayah of the group only | النص المشترك لعدة آيات تحت أول آية منها فقط"
+  "note": "Quranpedia book 475, dump 2026-12-01; edition: الأولى · عمادة البحث العلمي - جامعة الإمام محمد بن سعود الإسلامية.; 4009/6236 ayahs have text; a group of ayahs explained together has its text under the first ayah of the group only | النص المشترك لعدة آيات تحت أول آية منها فقط; removed from 114:4 the editors' introductions and study (source volume 1) | حذف من 114:4 مقدمات المحققين ودراستهم (الجزء 1 في المصدر)"
  },
  {
   "id": "quranpedia-tafsir-499",
