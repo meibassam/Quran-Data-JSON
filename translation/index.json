@@ -4,9 +4,10 @@
   "title": "Afar Translation - Mahmoud Abdulqader Hamza",
   "language": "aa",
   "language_name": "Afar",
-  "ayahs": 6236,
+  "ayahs": 6234,
   "path": "translation/aa/afar_hamza.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error: 35:11 and 35:12 are missing in the source (QuranEnc) and are left empty; the ayahs around them were shifted and are now re-aligned. 3:75 is in the source but glued to the end of 3:74; it was split out. Cyrillic look-alike letters typed inside Latin words in the source were replaced by the matching Latin letters | خطأ في المصدر: الآيتان 35:11 و35:12 مفقودتان في QuranEnc وتركتا فارغتين، وأعيد ترتيب الآيات المزاحة حولهما. والآية 3:75 موجودة في المصدر لكنها ملصقة في آخر 3:74 ففصلت. واستبدلت الحروف الكيريلية التي تشبه اللاتينية داخل الكلمات بالحروف اللاتينية المطابقة"
  },
  {
   "id": "asante_harun",
@@ -69,7 +70,8 @@
   "language_name": "Bosnian",
   "ayahs": 6236,
   "path": "translation/bs/bosnian_mihanovich.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 21:67 | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 21:67"
  },
  {
   "id": "bosnian_rwwad",
@@ -87,7 +89,8 @@
   "language_name": "Cebuano",
   "ayahs": 6236,
   "path": "translation/ceb/bisayan_rwwad.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 18:107, 39:26 | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 18:107, 39:26"
  },
  {
   "id": "german_bubenheim",
@@ -105,7 +108,8 @@
   "language_name": "German",
   "ayahs": 6236,
   "path": "translation/de/german_rwwad.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 15:83 (same text as another ayah) | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 15:83 (same text as another ayah)"
  },
  {
   "id": "english_hilali_khan",
@@ -177,7 +181,8 @@
   "language_name": "Fula (Fulani)",
   "ayahs": 6236,
   "path": "translation/ff/fulani_rwwad.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 56:40 (same text as another ayah) | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 56:40 (same text as another ayah)"
  },
  {
   "id": "french_montada",
@@ -204,7 +209,8 @@
   "language_name": "Gujarati",
   "ayahs": 6236,
   "path": "translation/gu/gujarati_omari.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error: in the source 3:30 repeats 3:29; 3:30 was taken from the same translator on quran.com resource 225 | خطأ في المصدر: الآية 3:30 تكرار لـ 3:29، فأخذت 3:30 من ترجمة المترجم نفسه في quran.com رقم 225"
  },
  {
   "id": "hausa_gummi",
@@ -213,7 +219,8 @@
   "language_name": "Hausa",
   "ayahs": 6236,
   "path": "translation/ha/hausa_gummi.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 35:31 (cut) | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 35:31 (cut)"
  },
  {
   "id": "hindi_omari",
@@ -285,7 +292,8 @@
   "language_name": "Georgian",
   "ayahs": 6236,
   "path": "translation/ka/georgian_rwwad.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 4:6, 9:76, 10:90 | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 4:6, 9:76, 10:90"
  },
  {
   "id": "khmer_cambodia",
@@ -303,7 +311,8 @@
   "language_name": "Khmer (Cambodian)",
   "ayahs": 6236,
   "path": "translation/km/khmer_rwwad.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 7:103 | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 7:103"
  },
  {
   "id": "kannada_hamza",
@@ -321,7 +330,8 @@
   "language_name": "Kurdish",
   "ayahs": 6236,
   "path": "translation/ku/kurdish_bamoki.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 3:2 | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 3:2"
  },
  {
   "id": "kyrgyz_hakimov",
@@ -337,18 +347,20 @@
   "title": "Lingala Translation - Mohammed Balangogo",
   "language": "ln",
   "language_name": "Lingala",
-  "ayahs": 6236,
+  "ayahs": 6235,
   "path": "translation/ln/lingala_zakaria.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error: 26:100 is missing in the source (QuranEnc) and is left empty; 26:87 held a page header; the ayahs around were re-aligned. Cyrillic look-alike letters typed inside Latin words in the source were replaced by the matching Latin letters | خطأ في المصدر: الآية 26:100 مفقودة في QuranEnc وتركت فارغة، و26:87 كان فيها عنوان صفحة، وأعيد ترتيب ما حولها. واستبدلت الحروف الكيريلية التي تشبه اللاتينية داخل الكلمات بالحروف اللاتينية المطابقة"
  },
  {
   "id": "lithuanian_rwwad",
   "title": "Lithuanian Translation - Rowwad Translation Center",
   "language": "lt",
   "language_name": "Lithuanian",
-  "ayahs": 6236,
+  "ayahs": 6235,
   "path": "translation/lt/lithuanian_rwwad.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error: in the source 39:45 holds the text of 17:46 and the translation of 39:45 is missing; the wrong text was removed and 39:45 is left empty | خطأ في المصدر: كان تحت 39:45 نص 17:46 وترجمة 39:45 نفسها مفقودة في المصدر، فحذف النص الخاطئ وتركت 39:45 فارغة · Source error kept as published (the only source has it): 55:66 (same text as another ayah) | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 55:66 (same text as another ayah)"
  },
  {
   "id": "maguindanao_rwwad",
@@ -357,7 +369,8 @@
   "language_name": "Maguindanao",
   "ayahs": 6236,
   "path": "translation/mdh/maguindanao_rwwad.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 54:28, 91:13 | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 54:28, 91:13"
  },
  {
   "id": "macedonian_group",
@@ -384,7 +397,8 @@
   "language_name": "Mossi (Mooré)",
   "ayahs": 6236,
   "path": "translation/mos/moore_rwwad.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 56:46 | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 56:46"
  },
  {
   "id": "msa-abdullahmuhamma",
@@ -402,7 +416,8 @@
   "language_name": "Dutch",
   "ayahs": 6236,
   "path": "translation/nl/dutch_center.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 29:5, 61:4 (cut) | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 29:5, 61:4 (cut)"
  },
  {
   "id": "ankobambara_dayyan",
@@ -411,7 +426,8 @@
   "language_name": "N'Ko",
   "ayahs": 6236,
   "path": "translation/nqo/ankobambara_dayyan.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 16:49 | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 16:49"
  },
  {
   "id": "oromo_ababor",
@@ -438,7 +454,8 @@
   "language_name": "Punjabi",
   "ayahs": 6236,
   "path": "translation/pa/punjabi_arif.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 4:174 | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 4:174"
  },
  {
   "id": "pashto_rwwad",
@@ -510,7 +527,8 @@
   "language_name": "Russian",
   "ayahs": 6236,
   "path": "translation/ru/rus-ignatyyulianovi.json",
-  "source": "fawazahmed0/quran-api"
+  "source": "fawazahmed0/quran-api",
+  "note": "Source error kept as published (the only source has it): 22:55 | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 22:55"
  },
  {
   "id": "rus-magomednuriosma",
@@ -519,7 +537,8 @@
   "language_name": "Russian",
   "ayahs": 6236,
   "path": "translation/ru/rus-magomednuriosma.json",
-  "source": "fawazahmed0/quran-api"
+  "source": "fawazahmed0/quran-api",
+  "note": "Source error kept as published (the only source has it): 33:45-46 (cut) | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 33:45-46 (cut)"
  },
  {
   "id": "rus-ministryofawqaf",
@@ -537,7 +556,8 @@
   "language_name": "Russian",
   "ayahs": 6236,
   "path": "translation/ru/rus-vporokhova.json",
-  "source": "fawazahmed0/quran-api"
+  "source": "fawazahmed0/quran-api",
+  "note": "Source error kept as published (the only source has it): 6:139 (cut) | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 6:139 (cut)"
  },
  {
   "id": "kinyarwanda_assoc",
@@ -555,7 +575,8 @@
   "language_name": "Sinhala",
   "ayahs": 6236,
   "path": "translation/si/sinhalese_mahir.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error: in the source 2:162, 4:10 and 18:16 repeat the ayah before them; they were taken from the same translator on quran.com resource 228 | خطأ في المصدر: الآيات 2:162 و4:10 و18:16 تكرار للآية التي قبلها، فأخذت من ترجمة المترجم نفسه في quran.com رقم 228"
  },
  {
   "id": "somali_yacob",
@@ -564,7 +585,8 @@
   "language_name": "Somali",
   "ayahs": 6236,
   "path": "translation/so/somali_yacob.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 1:1 (in English) | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 1:1 (in English)"
  },
  {
   "id": "albanian_nahi",
@@ -609,7 +631,8 @@
   "language_name": "Swahili",
   "ayahs": 6236,
   "path": "translation/sw/swahili_barawani.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error: in QuranEnc the main text of 17:84, 21:90, 26:99, 26:121, 26:122, 26:125, 37:71, 37:119 and 43:56 is shifted or repeated; these ayahs were taken from the same translator (Al-Barwani) on quran.com resource 49 | خطأ في المصدر: النص الاساسي للآيات 17:84 و21:90 و26:99 و26:121 و26:122 و26:125 و37:71 و37:119 و43:56 في QuranEnc مزاح او مكرر، فأخذت هذه الآيات من ترجمة البرواني نفسه في quran.com رقم 49"
  },
  {
   "id": "swahili_rwwad",
@@ -618,7 +641,8 @@
   "language_name": "Swahili",
   "ayahs": 6236,
   "path": "translation/sw/swahili_rwwad.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 24:55, 52:48 (cut) | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 24:55, 52:48 (cut)"
  },
  {
   "id": "tamil_baqavi",
@@ -663,7 +687,8 @@
   "language_name": "Tajik",
   "ayahs": 6236,
   "path": "translation/tg/tajik_arifi.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 56:39 | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 56:39"
  },
  {
   "id": "thai_rwwad",
@@ -672,7 +697,8 @@
   "language_name": "Thai",
   "ayahs": 6236,
   "path": "translation/th/thai_rwwad.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 37:169 (same text as another ayah) | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 37:169 (same text as another ayah)"
  },
  {
   "id": "tagalog_rwwad",
@@ -735,7 +761,8 @@
   "language_name": "Uzbek",
   "ayahs": 6236,
   "path": "translation/uz/uzbek_mansour.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error kept as published (the only source has it): 26:37 | خطا في المصدر ابقيناه كما نشر (المصدر الوحيد فيه الخطا نفسه): 26:37"
  },
  {
   "id": "uzbek_rwwad",
@@ -771,7 +798,8 @@
   "language_name": "Chinese",
   "ayahs": 6236,
   "path": "translation/zh/chinese_makin.json",
-  "source": "QuranEnc"
+  "source": "QuranEnc",
+  "note": "Source error: in the source (QuranEnc, and quran.com resource 109) 9:114 repeats 9:113; 9:114 was taken from the same translator (Ma Jian) on quran.com resource 56, an edition that writes 真主 where this edition writes 安拉 | خطأ في المصدر: الآية 9:114 في QuranEnc وفي quran.com رقم 109 تكرار لـ 9:113، فأخذت 9:114 من ترجمة المترجم نفسه (ما جيان) في quran.com رقم 56، وهي طبعة تكتب 真主 مكان 安拉"
  },
  {
   "id": "chinese_suliman",
