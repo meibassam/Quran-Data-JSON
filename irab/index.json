@@ -1,0 +1,106 @@
+[
+ {
+  "id": "al-dur-al-masun-lil-samin-al-halabi",
+  "name": "Al Dur Al Masun Lil Samin Al Halabi",
+  "author": "Al-Samin al-Halabi | السمين الحلبي",
+  "language": "ar",
+  "category": "irab",
+  "ayahs": 4596,
+  "surahs": 114,
+  "path": "irab/ar/al-dur-al-masun-lil-samin-al-halabi/",
+  "source": "spa5k/tafsir_api (quran.com)",
+  "note": "Partial by design: the author did not comment on every ayah | ناقص بطبيعة الكتاب: المؤلف لم يشرح كل آية"
+ },
+ {
+  "id": "al-i-rab-al-muyassar",
+  "name": "Iraab Al-Muyassar",
+  "author": null,
+  "language": "ar",
+  "category": "irab",
+  "ayahs": 6236,
+  "surahs": 114,
+  "path": "irab/ar/al-i-rab-al-muyassar/",
+  "source": "spa5k/tafsir_api (quran.com)"
+ },
+ {
+  "id": "al-jadwal-fi-i-rab-al-quran",
+  "name": "Al Jadwal fi I'rab Al Quran",
+  "author": "Mahmud Safi | محمود صافي",
+  "language": "ar",
+  "category": "irab",
+  "ayahs": 6236,
+  "surahs": 114,
+  "path": "irab/ar/al-jadwal-fi-i-rab-al-quran/",
+  "source": "spa5k/tafsir_api (quran.com)"
+ },
+ {
+  "id": "alrab-al-quran-li-da-as",
+  "name": "Alrab Al-Quran li-Da'as",
+  "author": "Ahmad Ubayd al-Da'as et al. | أحمد عبيد الدعاس وآخرون",
+  "language": "ar",
+  "category": "irab",
+  "ayahs": 6236,
+  "surahs": 114,
+  "path": "irab/ar/alrab-al-quran-li-da-as/",
+  "source": "spa5k/tafsir_api (quran.com)"
+ },
+ {
+  "id": "i-rab-al-quran-li-al-darwish",
+  "name": "I'rab Al Quran li Al Darwish",
+  "author": "Muhyi al-Din al-Darwish | محيي الدين درويش",
+  "language": "ar",
+  "category": "irab",
+  "ayahs": 6236,
+  "surahs": 114,
+  "path": "irab/ar/i-rab-al-quran-li-al-darwish/",
+  "source": "spa5k/tafsir_api (quran.com)"
+ },
+ {
+  "id": "quranpedia-e3rab-180",
+  "name": "المجتبى من مشكل إعراب القرآن الكريم",
+  "author": "أحمد بن محمد الخراط",
+  "language": "ar",
+  "category": "irab",
+  "ayahs": 5928,
+  "surahs": 114,
+  "path": "irab/ar/quranpedia-e3rab-180/",
+  "source": "Quranpedia (quranpedia.net)",
+  "note": "Quranpedia book 180, dump 2026-12-01; 5928/6236 ayahs have text; a group of ayahs explained together has its text under the first ayah of the group only | النص المشترك لعدة آيات تحت أول آية منها فقط"
+ },
+ {
+  "id": "quranpedia-e3rab-309",
+  "name": "التبيان في إعراب القرآن",
+  "author": "أبو البقاء محبّ الدين عبد الله بن الحسين بن عبد الله العكبريّ البغدادي",
+  "language": "ar",
+  "category": "irab",
+  "ayahs": 4992,
+  "surahs": 114,
+  "path": "irab/ar/quranpedia-e3rab-309/",
+  "source": "Quranpedia (quranpedia.net)",
+  "note": "Quranpedia book 309, dump 2026-12-01; edition: عيسى البابي الحلبي وشركاه; 4992/6236 ayahs have text; a group of ayahs explained together has its text under the first ayah of the group only | النص المشترك لعدة آيات تحت أول آية منها فقط"
+ },
+ {
+  "id": "quranpedia-e3rab-316",
+  "name": "إعراب القرآن",
+  "author": "مجموعة من المؤلفين",
+  "language": "ar",
+  "category": "irab",
+  "ayahs": 6232,
+  "surahs": 113,
+  "path": "irab/ar/quranpedia-e3rab-316/",
+  "source": "Quranpedia (quranpedia.net)",
+  "note": "Quranpedia book 316, dump 2026-12-01; edition: الأولى · دار المنير ودار الفارابي - دمشق; 6232/6236 ayahs have text; a group of ayahs explained together has its text under the first ayah of the group only | النص المشترك لعدة آيات تحت أول آية منها فقط"
+ },
+ {
+  "id": "quranpedia-e3rab-318",
+  "name": "إعراب القرآن",
+  "author": "أبو جعفر  أحمد بن محمد بن إسماعيل المصري النحوي",
+  "language": "ar",
+  "category": "irab",
+  "ayahs": 5911,
+  "surahs": 114,
+  "path": "irab/ar/quranpedia-e3rab-318/",
+  "source": "Quranpedia (quranpedia.net)",
+  "note": "Quranpedia book 318, dump 2026-12-01; edition: الأولى · منشورات محمد علي بيضون، دار الكتب العلمية، بيروت; 5911/6236 ayahs have text; a group of ayahs explained together has its text under the first ayah of the group only | النص المشترك لعدة آيات تحت أول آية منها فقط"
+ }
+]
