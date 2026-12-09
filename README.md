@@ -646,6 +646,21 @@ Ayah numbering follows the standard Madani mushaf (6,236 ayahs). The indexes [`t
 - Translations: [QuranEnc](https://quranenc.com) (موسوعة القرآن الكريم) and [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api).
 - Arabic text and 8 tafsirs in `quran-with-8-tafsirs/`: collected and aligned by the repository owner.
 
+## 📜 License | الرخصة
+
+The repository's own work (folder structure, JSON layout, index files, alignment and documentation) is under the [MIT License](./LICENSE). The texts themselves (tafsirs and translations) belong to their authors and publishers and stay under the terms of their sources:
+
+عمل المستودع نفسه (ترتيب المجلدات وشكل ملفات JSON والفهارس والمحاذاة والتوثيق) برخصة [MIT](./LICENSE). أما النصوص نفسها (التفاسير والترجمات) فملك مؤلفيها وناشريها، وتبقى على شروط مصادرها:
+
+| Source · المصدر | Terms · الشروط |
+|---|---|
+| [QuranEnc](https://quranenc.com/en/home/api/) (78 translations · 78 ترجمة) | Re-publishing is allowed without modifying, adding to or deleting the content, naming QuranEnc.com as the source, keeping the version number (in each file's `meta.version`), and updating to the latest version. يسمح باعادة النشر دون تعديل او اضافة او حذف، مع ذكر QuranEnc.com مصدرا، وابقاء رقم الطبعة (في `meta.version` داخل كل ملف)، والتحديث الى آخر طبعة. |
+| [spa5k/tafsir_api](https://github.com/spa5k/tafsir_api) (96 tafsirs · 96 تفسيرا) | MIT License. رخصة MIT. |
+| [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api) (9 translations · 9 ترجمات) | The Unlicense (public domain). رخصة Unlicense (ملكية عامة). |
+| QuranHub (Misraj AI), Tafsir-main, `quran-with-8-tafsirs/` | The terms of their original publishers. شروط ناشريها الاصليين. |
+
+If you republish a text, follow the terms of its source. من يعيد نشر نص فليتبع شروط مصدره.
+
 ## ⭐ Support | الدعم
 
 إن نفعك المستودع فضع له نجمة ⭐ وشاركه، فالنجوم تجعله يظهر لغيرك في البحث. If this dataset helps you, please **star ⭐ and share** it so others can find it. Issues and pull requests are welcome.
