@@ -12,7 +12,12 @@ The largest open **Quran JSON** dataset on GitHub: **201 tafsirs (Quran commenta
 
 | Folder | المحتوى | Content |
 |---|---|---|
-| [`tafsir/`](./tafsir/) | 201 تفسيرا بـ 34 لغة، ملف لكل سورة | 201 tafsirs in 34 languages, one file per surah |
+| [`tafsir/`](./tafsir/) | 166 تفسيرا بـ 34 لغة، ملف لكل سورة | 166 tafsirs in 34 languages, one file per surah |
+| [`irab/`](./irab/) | 9 كتب في إعراب القرآن | 9 books of Quran grammatical analysis (I'rab) |
+| [`gharib/`](./gharib/) | 15 كتابا في غريب القرآن ومعانيه | 15 books of Quran word meanings (Gharib and Ma'ani) |
+| [`ahkam/`](./ahkam/) | 8 كتب في أحكام القرآن | 8 books of Quran legal rulings (Ahkam) |
+| [`asbab-al-nuzul/`](./asbab-al-nuzul/) | كتابان في أسباب النزول | 2 books of occasions of revelation |
+| [`nasikh-mansukh/`](./nasikh-mansukh/) | كتاب في الناسخ والمنسوخ | 1 book on abrogation |
 | [`translation/`](./translation/) | 87 ترجمة لمعاني القرآن بـ 61 لغة، ملف لكل ترجمة | 87 Quran translations in 61 languages, one file per translation |
 | [`quran-with-8-tafsirs/`](./quran-with-8-tafsirs/) | بيانات القرآن الكريم كاملًا (114 سورة، 6236 آية) مع 8 تفاسير معتمدة، مهيأة ومنسقة بصيغة JSON لتكون جاهزة للاستخدام المباشر في تطبيقات الجوال، ومواقع الويب، وتطبيقات الخوادم (مثل Node.js) ومشاريع الذكاء الاصطناعي | Full Arabic Quran text with 8 classic Arabic tafsirs, one file per surah |
 | [`topical-division/`](./topical-division/) | التقسيم الموضوعي: 1231 موضوعا تغطي كل الآيات، بلونين عام وتفصيلي | Topical division: 1,231 topics covering every ayah, with colour categories |
@@ -43,16 +48,16 @@ surah = requests.get(f"{BASE}/quran-with-8-tafsirs/001_al-fatiha.json").json()
 
 **`tafsir/<lang>/<tafsir-id>/<NNN>.json`**: one surah of one tafsir (`NNN` = surah number, `001`..`114`). Most tafsirs cover all 114 surahs; the `surahs` field in the index gives the number for each one (أغلب التفاسير تغطي السور الـ114 كلها، وحقل `surahs` في الفهرس يذكر العدد لكل تفسير). Every translation covers all 6,236 ayahs except 3 whose source lost a few ayahs (`afar_hamza` 6234, `lingala_zakaria` and `lithuanian_rwwad` 6235 each; see the note in [`translation/index.json`](./translation/index.json)) (كل ترجمة تغطي الآيات كلها عدا 3 ترجمات فقد مصدرها آيات قليلة). A tafsir may not: some books explain only selected ayahs or difficult words, some sources have gaps. The `ayahs` field in the index and the count in the full list below show how many ayahs each tafsir has text for (عدد الآيات التي لها شرح في كل تفسير مذكور في الفهرس وفي القائمة أدناه). Ayah keys are ayah numbers. Some tafsirs explain a group of ayahs together; in most of them the same text is repeated under every ayah of the group, in some it sits under the first ayah of the group only (بعض التفاسير تشرح عدة آيات معا: في أكثرها يتكرر النص تحت كل آية من المجموعة، وفي بعضها يوضع تحت أول آية فقط).
 
-Each entry in `tafsir/index.json` has a `category` field (كل كتاب في الفهرس له حقل `category` يبين نوعه):
+The books of I'rab, Gharib, Ahkam, Asbab al-Nuzul and Nasikh have their own folders with the same layout (`<folder>/<lang>/<id>/<NNN>.json`) and their own `index.json`. `tafsir/index.json` still lists all 201 books, and each entry has a `category` field and its `path` (كتب الإعراب والغريب والأحكام وأسباب النزول والناسخ والمنسوخ في مجلدات خاصة بنفس الترتيب ولكل مجلد `index.json`. والفهرس `tafsir/index.json` ما زال يضم الكتب الـ 201 كلها، ولكل كتاب حقل `category` يبين نوعه وحقل `path` يبين مكانه):
 
-| `category` | النوع | Type | Books |
+| `category` = folder | النوع | Type | Books |
 |---|---|---|---|
 | `tafsir` | التفسير | Tafsir (commentary) | 166 |
-| `i3rab` | إعراب القرآن | I'rab (grammatical analysis) | 9 |
+| `irab` | إعراب القرآن | I'rab (grammatical analysis) | 9 |
 | `gharib` | غريب القرآن ومعانيه | Gharib and Ma'ani (word meanings) | 15 |
 | `ahkam` | أحكام القرآن | Ahkam (legal rulings) | 8 |
-| `asbab` | أسباب النزول | Asbab al-Nuzul (occasions of revelation) | 2 |
-| `nasikh` | الناسخ والمنسوخ | Al-Nasikh wal-Mansukh (abrogation) | 1 |
+| `asbab-al-nuzul` | أسباب النزول | Asbab al-Nuzul (occasions of revelation) | 2 |
+| `nasikh-mansukh` | الناسخ والمنسوخ | Al-Nasikh wal-Mansukh (abrogation) | 1 |
 
 ```json
 {"tafsir":"تفسير ابن كثير","author":"Ibn Kathir | ابن كثير","language":"ar","surah":1,"ayahs":{"1":"...","2":"..."}}
