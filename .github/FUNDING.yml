@@ -1,0 +1,10 @@
+# Donation links shown by the "Sponsor" (heart) button on the repository page.
+# روابط التبرع التي يعرضها زر Sponsor (القلب) في صفحة المستودع.
+# Edit the values below, then remove the "#" in front of the lines you use.
+# عدل القيم ثم احذف علامة # من بداية السطر الذي تستعمله.
+
+github: meibassam
+# ko_fi: your-ko-fi-name
+# buy_me_a_coffee: your-name
+# patreon: your-name
+# custom: ["https://mosahaf.com/donate"]
